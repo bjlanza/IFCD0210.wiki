@@ -1,1 +1,1 @@
-Welcome to the IFCD0210 wiki!
+Bienvenid@s al IFCD0210 wiki!
