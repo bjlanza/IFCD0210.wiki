@@ -1,9 +1,9 @@
-# Bienvenidos a la web del Certificado de Profesionalidad IFCD0210  
+# Bienvenid@s a la web del Certificado de Profesionalidad IFCD0210  
 (IFCD0210) DESARROLLO DE APLICACIONES CON TECNOLOGÍAS WEB (RD 1531/2011, de 31 de octubre, modificado por el RD 628/2013, de 2 de agosto)  
 
-Impartido en León Focyl  
+Impartido en Focyl - León  
 
-Dirección Abreviada http://bit.ly/WebFocyl
+Dirección Acortada - http://bit.ly/WebFocyl
 # Información del Certificado  
 ## Documentación Certificado
 
