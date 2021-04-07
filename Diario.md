@@ -6,7 +6,21 @@
   - [Webs](#webs)
   - [Tareas](#tareas)
 
+# 2021/04/09
+
 # 2021/04/08
+
+## Objetivos  
+* Recap - Día Anterior
+* Introducción Lenguajes
+* Etiquetas
+* Videos HTML
+
+## Tareas 
+- [ ] Crear Telegram ? 
+- [ ] Crear Cuenta Gmail para Single Sign-On
+- [ ] Crear Github Personal :heavy_check_mark:
+
 
 ### Cursos  
 [Desarrolladores Mozilla :es: :uk:](https://developer.mozilla.org/es/docs/Learn)  
@@ -22,7 +36,8 @@
 [HTML Living Standard Desarrolladores :uk:](https://html.spec.whatwg.org/dev/)  
 [Página de Desarrolladores Mozilla :es:](https://developer.mozilla.org/es/docs/Web/HTML)   
 [Desarrolladores Web Google :uk:](https://developers.google.com/web)  
-https://web.dev/ :uk:
+[Web.dev :uk:](https://web.dev/)  
+[htmlreference.io :uk:](https://htmlreference.io/)
 
 [Web de Ejemplo FI](https://studies.cs.helsinki.fi/exampleapp/)  
 
@@ -73,7 +88,4 @@ https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger
 
 [Unión Editorial Formación IFCD0210-MF0491_3-UF1841](https://issuu.com/unioneditorialformacion.es/docs/uf1481-issuu "Manual Completo en Español" )
 
-## Tareas 
-- [ ] Crear Telegram ? 
-- [x] Crear Github Personal :heavy_check_mark:
 
