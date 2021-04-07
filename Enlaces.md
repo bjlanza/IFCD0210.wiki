@@ -16,6 +16,10 @@ https://developers.google.com/web
 # CSS  
 
 # Accesibilidad
+## Herramientas  
+[Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)
+
+# FrontEnd
 
 # Testeo
 
@@ -27,6 +31,11 @@ https://caniuse.com/
 [Coder Dojo](https://coderdojo.com/)  
 [Proyecto Code](https://code.org/)  
 
+## Patrones de Diseño
+https://profile.es/blog/patrones-de-diseno-de-software/
+https://tuprogramas.com/que-son-los-patrones-de-diseno-de-software/
+https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_facade_1014
+
 
 # Python  
 
@@ -37,3 +46,7 @@ https://caniuse.com/
 [Markdown Emojis](https://github.com/StylishThemes/GitHub-Dark/wiki/Emoji)  
 [Stack Abuse Markdown](https://stackabuse.com/markdown-by-example/)  
 [Markdown Guide.org](https://www.markdownguide.org/basic-syntax)  
+[Youtube to Markdown](http://embedyoutube.org/)
+
+# Open CourseWare
+http://desarrolloweb.dlsi.ua.es/
