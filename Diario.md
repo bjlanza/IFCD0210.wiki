@@ -1,10 +1,13 @@
 # TOC - Tabla de Contenidos
 
+- [2021/04/09](#20210409)
 - [2021/04/08](#20210408)
+  - [Objetivos](#objetivos)
+  - [Tareas](#tareas)
+  - [Extra - Curvas de Aprendizaje](#extra---curvas-de-aprendizaje)
 - [2021/04/07](#20210407)
   - [Objetivos](#objetivos)
   - [Webs](#webs)
-  - [Tareas](#tareas)
 
 # 2021/04/09
 
