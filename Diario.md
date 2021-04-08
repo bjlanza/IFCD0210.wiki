@@ -10,7 +10,7 @@
   - [Webs](#webs)  
 
 # 2021/04/12
-
+https://mktoevents.com/Microsoft+Event/252369/157-GQE-382  
 
 # 2021/04/09
 > **Winston Churchill**: El éxito es ir de fracaso en fracaso sin perder el entusiasmo  
