@@ -7,32 +7,64 @@
   - [Extra - Curvas de Aprendizaje](#extra---curvas-de-aprendizaje)
 - [2021/04/07](#20210407)
   - [Objetivos](#objetivos)
-  - [Webs](#webs)
+  - [Webs](#webs)  
+
+# 2021/04/12
+
 
 # 2021/04/09
+> **Winston Churchill**: El éxito es ir de fracaso en fracaso sin perder el entusiasmo  
+
+## Reflexión 04/09
+![Mafalda - Aprendizaje](https://i.imgur.com/KcW8T4r.jpg)
+
+## Objetivos 04/09  
+* Recap - Día Anterior
+* Crear Cuenta Github
+
+## Aprender acerca de una etiqueta nueva
+
+[htmlreference.io :uk:](https://htmlreference.io/) Nos proporciona una visión colorista y sencilla de una etiqueta.  
+https://htmlreference.io/element/a/  
+
+La página de Desarrolladores de Mozilla nos proporciona información completa en castellano de la etiqueta.  
+https://developer.mozilla.org/es/docs/Web/HTML/Element/a  
+
+La información completa se encuentra en la especificación  
+https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element  
+
+En la wikipedia podemos encontrar fácilmente en que versión de HTML se introdujo la etiqueta.  
+https://es.wikipedia.org/wiki/Anexo:Elementos_HTML  
+
+Podemos practicar su uso en las lecciones específicas de W3schools.  
+https://www.w3schools.com/html/html_links.asp  
+
+
+## Tareas 04/08  
+- [ ] Crear Telegram ? 
+- [ ] Crear Cuenta Github
 
 # 2021/04/08
 
-## Objetivos  
+## Objetivos 04/08  
 * Recap - Día Anterior
 * Introducción Lenguajes
 * Etiquetas
 * Videos HTML
 
-## Tareas 
-- [ ] Crear Telegram ? 
+## Tareas 04/08  
 - [ ] Crear Cuenta Gmail para Single Sign-On
-- [ ] Crear Github Personal :heavy_check_mark:
+- [ ] Crear FreeCodeCamp :heavy_check_mark:
 
 
-### Cursos  
+## Cursos Web 04/08   
 [Desarrolladores Mozilla :es: :uk:](https://developer.mozilla.org/es/docs/Learn)  
-[Free Code Camp :uk:](https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5 "Free Code Camp Tutoriales")  
+[Free Code Camp :es: :uk:](https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5 "Free Code Camp Tutoriales")  
 [W3C School HTML :uk:](https://www.w3schools.com/html/html_basic.asp "Tutorial HTML de W3C School")  
 [Google Activate :es:](https://learndigital.withgoogle.com/activate/courses "Cursos Google Activate")  
 [Open Full Stack :es: :uk:](https://fullstackopen.com/es/)
 
-### Referencia HTML  
+## Referencia HTML  
 [Wikipedia :es: - World Wide Web](https://es.wikipedia.org/wiki/World_Wide_Web)  
 [Wikipedia :es: - HTML](https://es.wikipedia.org/wiki/HTML)  
 [HTML Living Standard Multipage :uk:](https://html.spec.whatwg.org/multipage/)  
@@ -65,7 +97,7 @@ https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger
 # 2021/04/07
 > Confucio: El hombre que mueve montañas, comienza cargando pequeñas piedras.
 
-## Objetivos  
+## Objetivos 04/07  
 * Bienvenida a clase  
 * Presentaciones  
 * Normas y conductas de clase
@@ -85,9 +117,7 @@ https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger
 </html>
 ```
 
-## Webs 
-
-### Libro Temario
+## Libro Temario
 
 [Unión Editorial Formación IFCD0210-MF0491_3-UF1841](https://issuu.com/unioneditorialformacion.es/docs/uf1481-issuu "Manual Completo en Español" )
 
