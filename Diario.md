@@ -1,16 +1,27 @@
 # TOC - Tabla de Contenidos
 
-- [2021/04/09](#20210409)
-- [2021/04/08](#20210408)
-  - [Objetivos](#objetivos)
-  - [Tareas](#tareas)
-  - [Extra - Curvas de Aprendizaje](#extra---curvas-de-aprendizaje)
-- [2021/04/07](#20210407)
-  - [Objetivos](#objetivos)
-  - [Webs](#webs)  
+- [2021/04/12](#2021-04-12)
+  * [Cursos Becas](#cursos-becas)
+- [2021/04/09](#2021-04-09)
+  * [Reflexión 04/09](#reflexi-n-04-09)
+  * [Objetivos 04/09](#objetivos-04-09)
+  * [Aprender acerca de una etiqueta nueva](#aprender-acerca-de-una-etiqueta-nueva)
+  * [Tareas 04/08](#tareas-04-08)
+- [2021/04/08](#2021-04-08)
+  * [Objetivos 04/08](#objetivos-04-08)
+  * [Tareas 04/08](#tareas-04-08-1)
+  * [Cursos Web 04/08](#cursos-web-04-08)
+  * [Referencia HTML](#referencia-html)
+- [2021/04/07](#2021-04-07)
+  * [Objetivos 04/07](#objetivos-04-07)
+  * [Libro Temario](#libro-temario)
 
 # 2021/04/12
+## Cursos Becas
 https://mktoevents.com/Microsoft+Event/252369/157-GQE-382  
+https://www.becas-santander.com/es/program/becas-santander-habilidades-evolution-1aedicion  
+https://www.becas-santander.com/es/program/becas-santander-tecnologia-digital-experience-ibm  
+https://www.becas-santander.com/es/program/tech-data-analytics-ubiqum   
 
 # 2021/04/09
 > **Winston Churchill**: El éxito es ir de fracaso en fracaso sin perder el entusiasmo  
@@ -78,21 +89,6 @@ https://www.w3schools.com/html/html_links.asp
 
 https://www.microsiervos.com/archivo/internet/el-verdadero-origen-de-internet.html  
 
-## Extra - Curvas de Aprendizaje
-[![Curvas de Aprendizaje](http://img.youtube.com/vi/d-ZSzuWl2nU/0.jpg)](http://www.youtube.com/watch?v=d-ZSzuWl2nU "Curvas de Aprendizajes")
-
-![](http://scielo.isciii.es/img/revistas/fem/v20n4//2014-9832-fem-20-4-149-g004.jpg)  
-
-https://gauchozen.com/como-aplicar-la-monta%C3%B1a-rusa-del-emprendedor-para-aprender-idiomas-en-dos-meses-4d062bce3c9e  
-![](https://miro.medium.com/max/700/1*i0fmxrweFg8W-aeL8ALNlg.png)  
-
-![](https://miro.medium.com/max/700/1*-eV4eGvJOriM2uRIbOHRmw.jpeg)  
-Tim Ferriss y su “The BiPolar Learning Graph” descrita en el libro 4 Hour Chef. Un libro recomendado para aprender a aprender.  
-
-### Efecto Dunning-Kruger
-https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger
-![](https://www.albertosoler.es/wp-content/uploads/2020/04/Sin-t%C3%ADtulo.001.jpeg)  
-![](https://i0.wp.com/oscarenfotos.com/wp-content/uploads/2018/11/kruger_dunnin_infografico_3438430.png)
 
 # 2021/04/07
 > Confucio: El hombre que mueve montañas, comienza cargando pequeñas piedras.
