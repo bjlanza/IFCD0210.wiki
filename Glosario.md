@@ -42,3 +42,23 @@ Este principio es sin duda alguna el que más me ha costado aceptar de los tres 
 https://blog.ahierro.es/a-que-huele-el-codigo-fuente/  
 
 
+# Curvas de Aprendizaje
+[![Curvas de Aprendizaje](http://img.youtube.com/vi/d-ZSzuWl2nU/0.jpg)](http://www.youtube.com/watch?v=d-ZSzuWl2nU "Curvas de Aprendizajes")
+
+![](http://scielo.isciii.es/img/revistas/fem/v20n4//2014-9832-fem-20-4-149-g004.jpg)  
+
+https://gauchozen.com/como-aplicar-la-monta%C3%B1a-rusa-del-emprendedor-para-aprender-idiomas-en-dos-meses-4d062bce3c9e  
+![](https://miro.medium.com/max/700/1*i0fmxrweFg8W-aeL8ALNlg.png)  
+
+![](https://miro.medium.com/max/700/1*-eV4eGvJOriM2uRIbOHRmw.jpeg)  
+Tim Ferriss y su “The BiPolar Learning Graph” descrita en el libro 4 Hour Chef. Un libro recomendado para aprender a aprender.  
+
+### Efecto Dunning-Kruger
+https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger  
+
+<img src="https://www.albertosoler.es/wp-content/uploads/2020/04/Sin-t%C3%ADtulo.001.jpeg" alt="Efecto Dunning-Kruger" width="750"/>  
+
+<img src="https://i0.wp.com/oscarenfotos.com/wp-content/uploads/2018/11/kruger_dunnin_infografico_3438430.png" alt="Efecto Dunning-Kruger" width="750"/>  
+
+
+
