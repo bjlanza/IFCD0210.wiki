@@ -33,8 +33,8 @@ https://caniuse.com/
 
 ## Patrones de Diseño
 https://profile.es/blog/patrones-de-diseno-de-software/
-https://tuprogramas.com/que-son-los-patrones-de-diseno-de-software/
-https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_facade_1014
+https://tuprogramas.com/que-son-los-patrones-de-diseno-de-software/  
+https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_facade_1014  
 
 
 # Python  
