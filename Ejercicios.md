@@ -17,7 +17,7 @@
 
 #### Ejercicio HTML 2  
 
-Escoger una etiqueta con atributos, explicar para que se utiliza. 
+Escoger una etiqueta con atributos, explicar para que se utiliza. Especificar la compatibilidad con los navegadores.
 3 Ejemplos de uso.
 
 Nombrar una etiqueta que este desde el origen de HTML. 
