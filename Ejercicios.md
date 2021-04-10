@@ -2,9 +2,30 @@
 
 ## UF1841 1  
 
+### Git - GitHub  
+#### Ejercicio 1 
+
+Crear un nuevo repositorio llamado **IFCD0210** dentro de vuestra cuenta.  
+Iremos trabajando con él, pero actualmente usaremos principalmente la funcionalidad de Wiki.  
+
+Si tenéis dudas, recordad que podemos consultar la documentación propia de GitHub.  
+[Crear nuevo repositorio](https://docs.github.com/es/github/creating-cloning-and-archiving-repositories/creating-a-new-repository)
+
 ### HTML
 
 #### Ejercicio HTML 1  
+
+Crear un documento HMTL, utilizando las etiquetas vista hasta el momento. 
+Incluyendo:  
+* Los 6 tipos de encabezados  
+* Uno o varios párrafos, probando las diferentes etiquetas para modificar el texto
+* Uno de los párrafos debe tener como fondo el color HoneyDew 
+* Un poema bien formateado
+* Una cita positiva
+* Diferentes enlaces con rutas absolutas pero con distintos targets
+
+
+
 ```html
 <html>
 <head>
