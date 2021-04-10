@@ -17,8 +17,17 @@
   * [Libro Temario](#libro-temario)
 
 # 2021/04/12
+
+## Objetivos 04/12  
+
 ## Cursos Becas
+[SEPE - Soporte tecnologías de la Información - 3000 Becas](https://www.fundae.es/actualidad/noticias/detallenoticia/2021/03/17/convenio-google-fundae-que-permitir%C3%A1-adquirir-el-certificado-en-soporte-de-tecnolog%C3%ADas-de-la-informaci%C3%B3n)  
+
+### Microsoft  
 https://mktoevents.com/Microsoft+Event/252369/157-GQE-382  
+https://fundacionesplai.org/blog/formacion-2/fundacion-esplai-y-microsoft-juntos-para-aumentar-el-alcance-de-la-global-skilling-initiative/  
+
+### Santander  
 https://www.becas-santander.com/es/program/becas-santander-habilidades-evolution-1aedicion  
 https://www.becas-santander.com/es/program/becas-santander-tecnologia-digital-experience-ibm  
 https://www.becas-santander.com/es/program/tech-data-analytics-ubiqum   
@@ -31,7 +40,7 @@ https://www.becas-santander.com/es/program/tech-data-analytics-ubiqum
 
 ## Objetivos 04/09  
 * Recap - Día Anterior
-* Crear Cuenta Github
+* Crear Repositorio Github :heavy_check_mark:
 
 ## Aprender acerca de una etiqueta nueva
 
