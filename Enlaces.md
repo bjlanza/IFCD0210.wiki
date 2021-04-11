@@ -6,25 +6,31 @@
 [Historia del Internet 03 Tiendas Online - Discovery Channel](https://www.youtube.com/watch?v=A6t6jRifA8o)
 
 # HTML  
-### Cursos Completos  
+## Cursos Completos  
 [Desarrolladores Mozilla :es: :uk:](https://developer.mozilla.org/es/docs/Learn)  
 [Free Code Camp :uk:](https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5 "Free Code Camp Tutoriales")  
 [W3C School HTML :uk:](https://www.w3schools.com/html/html_basic.asp "Tutorial HTML de W3C School")  
 [Google Activate :es:](https://learndigital.withgoogle.com/activate/courses "Cursos Google Activate")  
 
-### Referencia HTML  
+## Referencia HTML  
 [Wikipedia :es: - World Wide Web](https://es.wikipedia.org/wiki/World_Wide_Web)  
 [Wikipedia :es: - HTML](https://es.wikipedia.org/wiki/HTML)  
 https://html.spec.whatwg.org/multipage/  :uk:  
 https://html.spec.whatwg.org/dev/  :uk:  
 https://developer.mozilla.org/es/docs/Web/HTML  :es:  
 https://developers.google.com/web  
+[Códigos Ascii - HTML](https://ascii.cl/es/codigos-html.htm)
 
 # CSS  
 
 # Accesibilidad
 ## Herramientas  
+[Validador W3.org](https://validator.w3.org/#validate_by_input)
 [Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)
+
+# Imágenes
+[Especificación Webp de Google](https://developers.google.com/speed/webp)
+[Convertir Imágenes a Webp](https://imagen.online-convert.com/es/convertir-a-webp)
 
 # FrontEnd
 
@@ -36,7 +42,7 @@ https://caniuse.com/
 ## IDE - Entornos de desarrollo
 [Visual Studio Code](https://code.visualstudio.com/)  
 ### Extensiones VS Code  
-[Paquete Traducir en Español](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)  
+[Paquete Traducir al Español VSCode](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)  
 [Auto Rename Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)  
 [Auto Close Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
