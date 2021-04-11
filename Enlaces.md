@@ -1,3 +1,10 @@
+# Internet
+
+## Videos 
+[Historia del Internet 01 La guerra de navegadores - Discovery Channel](https://www.youtube.com/watch?v=LW6vQNE2jgc)  
+[Historia del Internet 02 La Guerra de Los Buscadores - Discovery Channel](https://www.youtube.com/watch?v=C5sYGxl5pAw)  
+[Historia del Internet 03 Tiendas Online - Discovery Channel](https://www.youtube.com/watch?v=A6t6jRifA8o)
+
 # HTML  
 ### Cursos Completos  
 [Desarrolladores Mozilla :es: :uk:](https://developer.mozilla.org/es/docs/Learn)  
@@ -26,6 +33,14 @@ https://developers.google.com/web
 https://caniuse.com/  
 
 # Programación General
+## IDE - Entornos de desarrollo
+[Visual Studio Code](https://code.visualstudio.com/)  
+### Extensiones VS Code  
+[Paquete Traducir en Español](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)  
+[Auto Rename Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)  
+[Auto Close Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
+[Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
 
 ## Proyectos educación programación  
 [Coder Dojo](https://coderdojo.com/)  
