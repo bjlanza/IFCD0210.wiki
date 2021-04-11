@@ -31,6 +31,7 @@ https://developers.google.com/web
 # Imágenes
 [Especificación Webp de Google](https://developers.google.com/speed/webp)
 [Convertir Imágenes a Webp](https://imagen.online-convert.com/es/convertir-a-webp)
+[Font Awesome](https://fontawesome.com/)
 
 # FrontEnd
 
