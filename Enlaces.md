@@ -27,11 +27,13 @@ https://developers.google.com/web
 ## Herramientas  
 [Validador W3.org](https://validator.w3.org/#validate_by_input)
 [Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)
+[What is my viewport](https://whatismyviewport.com/)
 
 # Imágenes
 [Especificación Webp de Google](https://developers.google.com/speed/webp)
 [Convertir Imágenes a Webp](https://imagen.online-convert.com/es/convertir-a-webp)
 [Font Awesome](https://fontawesome.com/)
+[FlatIcon](https://www.flaticon.com/)
 
 # FrontEnd
 
