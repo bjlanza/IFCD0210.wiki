@@ -18,18 +18,18 @@
 
 # 2021/04/12
 ## Repositorios Clase
-[Andrea Morgan](https://github.com/apmorganc)  
-[Víctor Cuesta](https://github.com/victorjcb)  
-[Emilio Alonso](https://github.com/emilioag48)  
-[Marcos Morán](https://github.com/marcosmc17)  
-[Aitor Arias](https://github.com/aitor-arias)  
-[María Antonia](https://github.com/nespraleon)  
-[Patricio Moreta](https://github.com/patriciomm)
-[Sebastian](https://github.com/zeuseon)  
-[Kasra](https://github.com/kasramahdavi)
-[Grecia](https://github.com/grecia010)  
-[Guillermo](https://github.com/guillermoAlc)  
-[Marta](https://github.com/marta1512)
+* [Andrea Morgan](https://github.com/apmorganc)  
+* [Víctor Cuesta](https://github.com/victorjcb)  
+* [Emilio Alonso](https://github.com/emilioag48)  
+* [Marcos Morán](https://github.com/marcosmc17)  
+* [Aitor Arias](https://github.com/aitor-arias)  
+* [María Antonia](https://github.com/nespraleon)  
+* [Patricio Moreta](https://github.com/patriciomm)  
+* [Sebastian](https://github.com/zeuseon)  
+* [Kasra](https://github.com/kasramahdavi)  
+* [Grecia](https://github.com/grecia010)  
+* [Guillermo](https://github.com/guillermoAlc)  
+* [Marta](https://github.com/marta1512)  
 
 ## Objetivos 04/12  
 
