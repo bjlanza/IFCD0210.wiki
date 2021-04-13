@@ -23,17 +23,17 @@ https://developers.google.com/web
 
 # CSS  
 
-https://jonsuh.com/hamburgers/
-https://getbootstrap.com/
-https://materializecss.com/
+https://jonsuh.com/hamburgers/  
+https://getbootstrap.com/  
+https://materializecss.com/  
 
 https://css-tricks.com/sass-vs-less/
 
 # Accesibilidad
 ## Herramientas  
-[Validador W3.org](https://validator.w3.org/#validate_by_input)
-[Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)
-[What is my viewport](https://whatismyviewport.com/)
+[Validador W3.org](https://validator.w3.org/#validate_by_input)  
+[Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)  
+[What is my viewport](https://whatismyviewport.com/)  
 
 # Imágenes
 [Especificación Webp de Google](https://developers.google.com/speed/webp)
