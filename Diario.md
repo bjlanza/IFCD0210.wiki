@@ -16,9 +16,22 @@
   * [Objetivos 04/07](#objetivos-04-07)
   * [Libro Temario](#libro-temario)
 
-# 2021/04/12
+# 2021/04/14  
+https://developer.mozilla.org/es/docs/Web/Guide/HTML/Content_categories#phrasing_content  
 [Validador W3](https://validator.w3.org/#validate_by_input)  
-http://htmlivecode.com/  
+http://htmlivecode.com/ 
+https://webcode.tools/generators/css  
+
+# 2021/04/13
+## Tablas HTML 04/13
+https://www.tablesgenerator.com/html_tables   
+https://divtable.com/table-styler/  
+
+![Horario Clase](https://revistaedu.co/wp-content/uploads/2018/11/horario-de-clase2.jpg)  
+
+## Formularios  
+https://developer.mozilla.org/es/docs/conflicting/Learn/Forms  
+https://developer.mozilla.org/es/docs/Learn/Forms/Your_first_form  
 
 ## Repositorios Clase
 * [Andrea Morgan](https://github.com/apmorganc)  
