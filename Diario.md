@@ -17,6 +17,9 @@
   * [Libro Temario](#libro-temario)
 
 # 2021/04/12
+[Validador W3](https://validator.w3.org/#validate_by_input)  
+http://htmlivecode.com/  
+
 ## Repositorios Clase
 * [Andrea Morgan](https://github.com/apmorganc)  
 * [Víctor Cuesta](https://github.com/victorjcb)  
