@@ -225,7 +225,7 @@ El juego de caracteres del documento deberá ser utf-8 usando una etiqueta meta 
 El autor de la carta debe estar especificado con la etiqueta meta correspondiente.  
 El CSS proporcionado deberá estar incluido dentro de la etiqueta adecuada.  
 
-Utiliza el [https://validator.w3.org/#validate_by_input](Validador de HTML )W3C HTML para validar tu HTML; recibirás puntos de bonificación si se valida.
+Utiliza el [Validador W3](https://validator.w3.org/#validate_by_input) W3C HTML para validar tu HTML; recibirás puntos de bonificación si se valida.
 
 #### Ejercicio 5
 <div class="section" >
