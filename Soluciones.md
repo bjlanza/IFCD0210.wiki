@@ -10,9 +10,11 @@
   <body>
     <h1>Quick hummus recipe</h1>
 
-    <p>This recipe makes quick, tasty hummus, with no messing. It has been adapted from a number of different recipes that I have read over the years.</p>
+    <p>This recipe makes quick, tasty hummus, with no messing. 
+It has been adapted from a number of different recipes that I have read over the years.</p>
 
-   <p>hummus is a delicious thick paste used heavily in Greek and Middle Eastern dishes. It is very tasty with salad, grilled meats and pitta breads.</p>
+   <p>hummus is a delicious thick paste used heavily in Greek and Middle Eastern dishes. ç
+It is very tasty with salad, grilled meats and pitta breads.</p>
 
     <h2>Ingredients</h2>
 
@@ -37,7 +39,8 @@
       <li>If you want a smooth hummus, process it for a longer time.</li>
     </ol>
 
-    <p>For a different flavour, you could try blending in a small measure of lemon and coriander, chili pepper, lime and chipotle, harissa and mint, or spinach and feta cheese. Experiment and see what works for you.</p>
+    <p>For a different flavour, you could try blending in a small measure of lemon and coriander, 
+chili pepper, lime and chipotle, harissa and mint, or spinach and feta cheese. Experiment and see what works for you.</p>
 
     <h2>Storage</h2>
 
