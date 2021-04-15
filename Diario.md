@@ -16,6 +16,9 @@
   * [Objetivos 04/07](#objetivos-04-07)
   * [Libro Temario](#libro-temario)
 
+# 2021/04/15  
+https://www.udemy.com/course/html-css-certification-course-for-beginners-e/?ranMID=39197&ranEAID=hL3Qp0zRBOc&ranSiteID=hL3Qp0zRBOc-jvN27i7ebAlkAA4BdKF.7Q&LSNPUBID=hL3Qp0zRBOc&couponCode=FE2B3F268C7539F310D6   
+
 # 2021/04/14  
 https://developer.mozilla.org/es/docs/Web/Guide/HTML/Content_categories#phrasing_content  
 [Validador W3](https://validator.w3.org/#validate_by_input)  
