@@ -3,7 +3,7 @@
 ## Videos 
 [Historia del Internet 01 La guerra de navegadores - Discovery Channel](https://www.youtube.com/watch?v=LW6vQNE2jgc)  
 [Historia del Internet 02 La Guerra de Los Buscadores - Discovery Channel](https://www.youtube.com/watch?v=C5sYGxl5pAw)  
-[Historia del Internet 03 Tiendas Online - Discovery Channel](https://www.youtube.com/watch?v=A6t6jRifA8o)
+[Historia del Internet 03 Tiendas Online - Discovery Channel](https://www.youtube.com/watch?v=A6t6jRifA8o)  
 
 # HTML  
 ## Cursos Completos  
@@ -19,7 +19,7 @@ https://html.spec.whatwg.org/multipage/  :uk:
 https://html.spec.whatwg.org/dev/  :uk:  
 https://developer.mozilla.org/es/docs/Web/HTML  :es:  
 https://developers.google.com/web  
-[Códigos Ascii - HTML](https://ascii.cl/es/codigos-html.htm)
+[Códigos Ascii - HTML](https://ascii.cl/es/codigos-html.htm)  
 
 # CSS  
 
@@ -27,7 +27,9 @@ https://jonsuh.com/hamburgers/
 https://getbootstrap.com/  
 https://materializecss.com/  
 
-https://css-tricks.com/sass-vs-less/
+https://css-tricks.com/sass-vs-less/  
+## Tipografías  
+https://fonts.google.com/  
 
 # Accesibilidad
 ## Herramientas  
@@ -36,24 +38,24 @@ https://css-tricks.com/sass-vs-less/
 [What is my viewport](https://whatismyviewport.com/)  
 
 # Imágenes
-[Especificación Webp de Google](https://developers.google.com/speed/webp)
-[Convertir Imágenes a Webp](https://imagen.online-convert.com/es/convertir-a-webp)
-[Font Awesome](https://fontawesome.com/)
-[FlatIcon](https://www.flaticon.com/)
+[Especificación Webp de Google](https://developers.google.com/speed/webp)  
+[Convertir Imágenes a Webp](https://imagen.online-convert.com/es/convertir-a-webp)  
+[Font Awesome](https://fontawesome.com/)  
+[FlatIcon](https://www.flaticon.com/)  
 
-# FrontEnd
+# FrontEnd  
 
 # Testeo
 
 https://caniuse.com/  
 
-# Programación General
-## IDE - Entornos de desarrollo
+# Programación General  
+## IDE - Entornos de desarrollo  
 [Visual Studio Code](https://code.visualstudio.com/)  
 ### Extensiones VS Code  
 [Paquete Traducir al Español VSCode](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)  
 [Auto Rename Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)  
-[Auto Close Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+[Auto Close Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)  
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
 [Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
 
@@ -62,7 +64,7 @@ https://caniuse.com/
 [Proyecto Code](https://code.org/)  
 
 ## Patrones de Diseño
-https://profile.es/blog/patrones-de-diseno-de-software/
+https://profile.es/blog/patrones-de-diseno-de-software/  
 https://tuprogramas.com/que-son-los-patrones-de-diseno-de-software/  
 https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_facade_1014  
 
@@ -76,7 +78,7 @@ https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_f
 [Markdown Emojis](https://github.com/StylishThemes/GitHub-Dark/wiki/Emoji)  
 [Stack Abuse Markdown](https://stackabuse.com/markdown-by-example/)  
 [Markdown Guide.org](https://www.markdownguide.org/basic-syntax)  
-[Youtube to Markdown](http://embedyoutube.org/)
+[Youtube to Markdown](http://embedyoutube.org/)  
 
 # Open CourseWare
-http://desarrolloweb.dlsi.ua.es/
+http://desarrolloweb.dlsi.ua.es/  
