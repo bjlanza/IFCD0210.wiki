@@ -16,13 +16,35 @@
   * [Objetivos 04/07](#objetivos-04-07)
   * [Libro Temario](#libro-temario)
 
+# 2021/04/19    
+
+https://www.elconfidencial.com/tecnologia/novaceno/2021-04-16/pintura-mas-blanca-del-mundo-enfria-edificios_3037828/
+https://magnet.xataka.com/en-diez-minutos/el-color-negro-mas-negro-del-mundo-es-ahora-aun-mas-negro-y-ya-es-capaz-de-tragarse-cualquier-cosa
+
+## CSS 04/19  
+http://www.csszengarden.com/  
+https://github.com/mezzoblue/csszengarden.com  
+https://jigsaw.w3.org/css-validator/  
+https://fonts.google.com/ 
+
+# 2021/04/16  
+## Trabajo 04/16  
+https://opportunity.linkedin.com/es-es/skills-for-in-demand-jobs  
+https://www.linkedin.com/learning/paths/conviertete-en-desarrollador-web-full-stack  
+
+## Imgs 04/16 
+https://www.flaticon.com/packs/unicorn-4  
+
+<img src="https://www.flaticon.com/svg/vstatic/svg/3468/3468236.svg?token=exp=1618583773~hmac=083726f42a37d3397768d8bd1ace169a" alt="HTML5 Doctor Logo" width="100"/>
+
+
 # 2021/04/15  
 https://www.udemy.com/course/html-css-certification-course-for-beginners-e/?ranMID=39197&ranEAID=hL3Qp0zRBOc&ranSiteID=hL3Qp0zRBOc-jvN27i7ebAlkAA4BdKF.7Q&LSNPUBID=hL3Qp0zRBOc&couponCode=FE2B3F268C7539F310D6   
 
 # 2021/04/14  
 https://developer.mozilla.org/es/docs/Web/Guide/HTML/Content_categories#phrasing_content  
 [Validador W3](https://validator.w3.org/#validate_by_input)  
-http://htmlivecode.com/ 
+http://htmlivecode.com/  
 https://webcode.tools/generators/css  
 
 # 2021/04/13
