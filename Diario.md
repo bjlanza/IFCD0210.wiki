@@ -1,7 +1,19 @@
 # TOC - Tabla de Contenidos
-
-- [2021/04/12](#2021-04-12)
+- [2021/04/19](#2021-04-19)
+  * [CSS 04/19](#css-04-19)
+- [2021/04/16](#2021-04-16)
+  * [Trabajo 04/16](#trabajo-04-16)
+  * [Imgs 04/16](#imgs-04-16)
+- [2021/04/15](#2021-04-15)
+- [2021/04/14](#2021-04-14)
+- [2021/04/13](#2021-04-13)
+  * [Tablas HTML 04/13](#tablas-html-04-13)
+  * [Formularios](#formularios)
+  * [Repositorios Clase](#repositorios-clase)
+  * [Objetivos 04/12](#objetivos-04-12)
   * [Cursos Becas](#cursos-becas)
+    + [Microsoft](#microsoft)
+    + [Santander](#santander)
 - [2021/04/09](#2021-04-09)
   * [Reflexión 04/09](#reflexi-n-04-09)
   * [Objetivos 04/09](#objetivos-04-09)
@@ -26,6 +38,8 @@ http://www.csszengarden.com/
 https://github.com/mezzoblue/csszengarden.com  
 https://jigsaw.w3.org/css-validator/  
 https://fonts.google.com/ 
+https://uniwebsidad.com/libros/css/capitulo-1  
+https://getbootstrap.com/  
 
 # 2021/04/16  
 ## Trabajo 04/16  
