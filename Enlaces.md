@@ -26,10 +26,14 @@ https://developers.google.com/web
 https://jonsuh.com/hamburgers/  
 https://getbootstrap.com/  
 https://materializecss.com/  
-
 https://css-tricks.com/sass-vs-less/  
+https://htmlcheatsheet.com/css/  
 ## Tipografías  
 https://fonts.google.com/  
+
+# Javascript  
+## Librerías  
+https://emberjs.com/  
 
 # Accesibilidad
 ## Herramientas  
@@ -51,13 +55,23 @@ https://caniuse.com/
 
 # Programación General  
 ## IDE - Entornos de desarrollo  
+### Visual Studio Code  
 [Visual Studio Code](https://code.visualstudio.com/)  
-### Extensiones VS Code  
+#### Extensiones VS Code  
 [Paquete Traducir al Español VSCode](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)  
 [Auto Rename Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)  
 [Auto Close Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)  
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
 [Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
+[LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+
+### Atom  
+https://atom.io/   
+#### Plugins - Atom  
+https://teletype.atom.io/   
+
+### Notepad ++
+https://notepad-plus-plus.org/  
 
 ## Proyectos educación programación  
 [Coder Dojo](https://coderdojo.com/)  
