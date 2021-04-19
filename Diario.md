@@ -28,10 +28,42 @@
   * [Objetivos 04/07](#objetivos-04-07)
   * [Libro Temario](#libro-temario)
 
+# 2021/04/21    
+https://javascriptweekly.com/  
+
+## Visual Studio Code Liveshare  
+[LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+https://prod.liveshare.vsengsaas.visualstudio.com/join?06C13338B65BFAFC1218C352E5BA72B18A71
+
+# 2021/04/20  
+http://nvidia-research-mingyuliu.com/gaugan  
+https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html  
+
+## CSS 04/20    
+https://uniwebsidad.com/libros/css/capitulo-2/selectores-avanzados
+https://htmlcheatsheet.com/css/  
+
+
+### Selectores 04/20
+[MDN Selectores](https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors  )
+[Selectores W3org](https://www.w3.org/TR/2018/REC-selectors-3-20181106/  )
+[W3School Selectores](https://www.w3schools.com/cssref/css_selectors.asp)
+
+https://flukeout.github.io/#  
+
+### Unidades
+https://www.w3schools.com/cssref/css_units.asp 
+
+### FlexBox  
+https://flexboxfroggy.com/#es  
+
+
+
 # 2021/04/19    
 
 https://www.elconfidencial.com/tecnologia/novaceno/2021-04-16/pintura-mas-blanca-del-mundo-enfria-edificios_3037828/
-https://magnet.xataka.com/en-diez-minutos/el-color-negro-mas-negro-del-mundo-es-ahora-aun-mas-negro-y-ya-es-capaz-de-tragarse-cualquier-cosa
+https://magnet.xataka.com/en-diez-minutos/el-color-negro-mas-negro-del-mundo-es-ahora-aun-mas-negro-y-ya-es-capaz-de-tragarse-cualquier-cosa  
+http://nvidia-research-mingyuliu.com/gaugan  
 
 ## CSS 04/19  
 http://www.csszengarden.com/  
@@ -49,7 +81,7 @@ https://www.linkedin.com/learning/paths/conviertete-en-desarrollador-web-full-st
 ## Imgs 04/16 
 https://www.flaticon.com/packs/unicorn-4  
 
-<img src="https://www.flaticon.com/svg/vstatic/svg/3468/3468236.svg?token=exp=1618583773~hmac=083726f42a37d3397768d8bd1ace169a" alt="HTML5 Doctor Logo" width="100"/>
+<img src="https://www.flaticon.com/svg/vstatic/svg/3468/3468236.svg?token=exp=1618583773~hmac=083726f42a37d3397768d8bd1ace169a" alt="HTML5 Doctor Logo" width="100"/>  
 
 
 # 2021/04/15  
