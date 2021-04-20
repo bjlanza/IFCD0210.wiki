@@ -28,14 +28,18 @@
   * [Objetivos 04/07](#objetivos-04-07)
   * [Libro Temario](#libro-temario)
 
-# 2021/04/21    
-https://javascriptweekly.com/  
-https://docs.emmet.io/abbreviations/syntax/  
-https://docs.emmet.io/cheat-sheet/  
-
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
-https://prod.liveshare.vsengsaas.visualstudio.com/join?33725147DA1A6EDB5B2F9C0638262E3D54C6  
+
+# 2021/04/22  
+https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
+
+
+# 2021/04/21    
+https://javascriptweekly.com/  
+Documentación para los las abreviaciones de teclado  
+https://docs.emmet.io/abbreviations/syntax/  
+https://docs.emmet.io/cheat-sheet/  
 
 # 2021/04/20  
 http://nvidia-research-mingyuliu.com/gaugan  
