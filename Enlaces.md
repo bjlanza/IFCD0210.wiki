@@ -28,12 +28,27 @@ https://getbootstrap.com/
 https://materializecss.com/  
 https://css-tricks.com/sass-vs-less/  
 https://htmlcheatsheet.com/css/  
+
 ## Tipografías  
-https://fonts.google.com/  
+https://fonts.google.com/ 
+
+## Frameworks CSS  
+[TailWind](https://tailwindcss.com/)   
 
 # Javascript  
 ## Librerías  
 https://emberjs.com/  
+https://svelte.dev/  
+https://github.com/pugjs/pug  
+https://dojo.io/  
+https://protype.js.org/  
+https://d3js.org/  
+http://velocityjs.org/ 
+
+## Plataformas Code Sharing  
+https://codepen.io/trending  
+https://replit.com/  
+
 
 # Accesibilidad
 ## Herramientas  
@@ -48,6 +63,8 @@ https://emberjs.com/
 [FlatIcon](https://www.flaticon.com/)  
 
 # FrontEnd  
+
+https://www.codigocorrecto.com/angular/que-es-mas-facil-de-aprender-angular-o-react-js/  
 
 # Testeo
 
@@ -64,6 +81,8 @@ https://caniuse.com/
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
 [Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+
+https://docs.emmet.io/abbreviations/syntax/  
 
 ### Atom  
 https://atom.io/   
