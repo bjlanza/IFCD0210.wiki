@@ -35,7 +35,7 @@ https://docs.emmet.io/cheat-sheet/
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
-https://prod.liveshare.vsengsaas.visualstudio.com/join?06C13338B65BFAFC1218C352E5BA72B18A71  
+https://prod.liveshare.vsengsaas.visualstudio.com/join?33725147DA1A6EDB5B2F9C0638262E3D54C6  
 
 # 2021/04/20  
 http://nvidia-research-mingyuliu.com/gaugan  
