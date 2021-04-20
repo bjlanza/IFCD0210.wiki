@@ -121,6 +121,9 @@ https://developer.mozilla.org/es/docs/Learn/Forms/Your_first_form
 * [Grecia](https://github.com/grecia010)  
 * [Guillermo](https://github.com/guillermoAlc)  
 * [Marta](https://github.com/marta1512)  
+* [Mafer](https://github.com/mafervizc)  
+* [Sergio](https://github.com/tempty90)  
+
 
 ## Objetivos 04/12  
 
