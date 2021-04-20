@@ -11,6 +11,8 @@
 [Free Code Camp :uk:](https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5 "Free Code Camp Tutoriales")  
 [W3C School HTML :uk:](https://www.w3schools.com/html/html_basic.asp "Tutorial HTML de W3C School")  
 [Google Activate :es:](https://learndigital.withgoogle.com/activate/courses "Cursos Google Activate")  
+https://github.com/microsoft/Web-Dev-For-Beginners  
+https://github.com/mdn/learning-area
 
 ## Referencia HTML  
 [Wikipedia :es: - World Wide Web](https://es.wikipedia.org/wiki/World_Wide_Web)  
@@ -19,21 +21,28 @@ https://html.spec.whatwg.org/multipage/  :uk:
 https://html.spec.whatwg.org/dev/  :uk:  
 https://developer.mozilla.org/es/docs/Web/HTML  :es:  
 https://developers.google.com/web  
-[Códigos Ascii - HTML](https://ascii.cl/es/codigos-html.htm)  
+[Códigos ASCII - HTML](https://ascii.cl/es/codigos-html.htm)  
 
 # CSS  
 
+https://css-tricks.com/sass-vs-less/  
+https://htmlcheatsheet.com/css/  
+
+## Selectores CSS  
+https://css4-selectors.com/selectors/  
+
+## FlexBox - Grid
+https://www.smashingmagazine.com/2016/11/css-grids-flexbox-box-alignment-new-layout-standard/  
+
+## Frameworks CSS  
+[TailWind](https://tailwindcss.com/)   
 https://jonsuh.com/hamburgers/  
 https://getbootstrap.com/  
 https://materializecss.com/  
-https://css-tricks.com/sass-vs-less/  
-https://htmlcheatsheet.com/css/  
 
 ## Tipografías  
 https://fonts.google.com/ 
 
-## Frameworks CSS  
-[TailWind](https://tailwindcss.com/)   
 
 # Javascript  
 ## Librerías  
@@ -61,6 +70,17 @@ https://replit.com/
 [Convertir Imágenes a Webp](https://imagen.online-convert.com/es/convertir-a-webp)  
 [Font Awesome](https://fontawesome.com/)  
 [FlatIcon](https://www.flaticon.com/)  
+
+# Recursos  
+## Bancos de Imágenes - Videos  
+https://es.videezy.com/  
+https://dareful.com/  
+https://www.pexels.com/  
+https://pixabay.com/es/videos/  
+## Audio  
+https://www.bensound.com/    
+
+
 
 # FrontEnd  
 
