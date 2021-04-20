@@ -30,6 +30,8 @@
 
 # 2021/04/21    
 https://javascriptweekly.com/  
+https://docs.emmet.io/abbreviations/syntax/  
+https://docs.emmet.io/cheat-sheet/  
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
@@ -42,14 +44,16 @@ https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html
 ## CSS 04/20    
 https://uniwebsidad.com/libros/css/capitulo-2/selectores-avanzados
 https://htmlcheatsheet.com/css/  
-
+https://google.github.io/styleguide/htmlcssguide.html#Optional_Tags
 
 ### Selectores 04/20
 [MDN Selectores](https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors  )
 [Selectores W3org](https://www.w3.org/TR/2018/REC-selectors-3-20181106/  )
 [W3School Selectores](https://www.w3schools.com/cssref/css_selectors.asp)
 
-https://flukeout.github.io/#  
+[CSS Dinner - Fluke Out](https://flukeout.github.io/#  )
+[Código CSS Dinner - Github](https://github.com/flukeout/css-diner  )
+[Soluciones CSS Dinner](https://gist.github.com/chrisman/fcb0a88459cd98239dbe6d2d200b02d1)
 
 ### Unidades
 https://www.w3schools.com/cssref/css_units.asp 
