@@ -33,6 +33,10 @@
 
 # 2021/04/22  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps  
+https://developer.mozilla.org/es/docs/Learn/JavaScript  
+https://github.com/mdn/learning-area/blob/master/javascript/introduction-to-js-1/what-is-js/script.js  
+https://cybmeta.com/var-let-y-const-en-javascript
 
 
 # 2021/04/21    
