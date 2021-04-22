@@ -1,4 +1,5 @@
 # Principios Programación  
+<img src="https://scontent.fmad8-1.fna.fbcdn.net/v/t1.6435-9/175133038_745096652847781_3203127808931805216_n.jpg?_nc_cat=104&ccb=1-3&_nc_sid=8bfeb9&_nc_ohc=iovtWyimOtwAX_t5bOc&_nc_oc=AQm3XBwvqWhBhqBb6zLWyJ_6TUWV-C-cmdoby4L9h-Bp3b5PLgtEFtFDxgO7tPD3ARA&_nc_ht=scontent.fmad8-1.fna&oh=fab3d8144d64a44cf2651cb869fc6be6&oe=60A6C039" alt="Acrónimos" width="400">  
 
 https://en.wikipedia.org/wiki/List_of_software_development_philosophies   
 
