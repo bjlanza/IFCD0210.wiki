@@ -33,16 +33,24 @@
 
 # 2021/04/27  
   ![varlet](https://user-images.githubusercontent.com/4384524/116123586-76fc1e80-a6c3-11eb-9da9-75c8bd588959.PNG)  
+https://cybmeta.com/var-let-y-const-en-javascript  
+https://developer.mozilla.org/es/docs/Glossary/Hoisting  
+https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/let  
+https://www.freecodecamp.org/news/what-is-the-temporal-dead-zone/  
+https://www.youtube.com/watch?v=bvkY9ey83yY  
 
 # 2021/04/26  
 
+[UOC - Modulo 1 - Programación Scripts](https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html)  
+https://github.com/leonardomso/33-js-concepts  
+https://github.com/kamranahmedse/developer-roadmap 
+https://jshint.com/  
+https://github.com/paolocarrasco/javascript-style-guide  
 
 # 2021/04/22  
-[UOC - Modulo 1 - Programación Scripts](https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html)  
 https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps  
 https://developer.mozilla.org/es/docs/Learn/JavaScript  
 https://github.com/mdn/learning-area/blob/master/javascript/introduction-to-js-1/what-is-js/script.js  
-https://cybmeta.com/var-let-y-const-en-javascript
 
 
 # 2021/04/21    
