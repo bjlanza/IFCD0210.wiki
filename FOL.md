@@ -15,6 +15,8 @@ https://www.chollometro.com/visit/threaddesc/561125/752167
 HTML, CSS  
 https://www.chollometro.com/visit/threaddesc/561125/752357    
 https://www.chollometro.com/visit/threaddesc/561125/752356    
+Becas Udacity - 15.000 Plazas Primer modulo [Aplicar - Becas](https://www.udacity.com/scholarships/suse-cloud-native-foundations-scholarship)    
+
 
 ## 21/04/21 - Cursos
 https://www.coursera.org/promo/coursera-birthday-2021  
