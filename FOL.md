@@ -14,7 +14,10 @@ https://www.chollometro.com/visit/threaddesc/561125/752166
 https://www.chollometro.com/visit/threaddesc/561125/752167  
 HTML, CSS  
 https://www.chollometro.com/visit/threaddesc/561125/752357    
-https://www.chollometro.com/visit/threaddesc/561125/752356    
+https://www.chollometro.com/visit/threaddesc/561125/752356  
+
+Cursos Gratis  
+[Building Modern Python Apps](https://www.coursera.org/learn/building-modern-python-applications-on-aws) - Curso Gratis hasta 30/4  
 Becas Udacity - 15.000 Plazas Primer modulo [Aplicar - Becas](https://www.udacity.com/scholarships/suse-cloud-native-foundations-scholarship)    
 
 
