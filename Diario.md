@@ -31,6 +31,12 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/04/27  
+  ![varlet](https://user-images.githubusercontent.com/4384524/116123586-76fc1e80-a6c3-11eb-9da9-75c8bd588959.PNG)  
+
+# 2021/04/26  
+
+
 # 2021/04/22  
 [UOC - Modulo 1 - Programación Scripts](https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html)  
 https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps  
