@@ -4,8 +4,8 @@
 https://talento.ildefe.es/ofertas-de-trabajo/  
 https://www.leonoticias.com/leon/softwareone-creara-leon-hub-desarrollo-aplicaciones-europa-busca-trabajadores-20210422134711-nt.html  
 
-# Cursos´
-## 22/04/25 - Cursos
+# Cursos
+## 21/04/25 - Cursos
 https://capacitateparaelempleo.org/
 
 Cursos HTML, CSS, JavaScript  
@@ -16,7 +16,7 @@ HTML, CSS
 https://www.chollometro.com/visit/threaddesc/561125/752357    
 https://www.chollometro.com/visit/threaddesc/561125/752356    
 
-## 22/04/21 - Cursos
+## 21/04/21 - Cursos
 https://www.coursera.org/promo/coursera-birthday-2021  
 [Examenes Azure 900](https://www.chollometro.com/visit/threaddesc/558630/749736)  
 
