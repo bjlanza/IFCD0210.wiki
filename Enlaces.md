@@ -39,7 +39,8 @@ https://htmlcheatsheet.com/css/
 
 ## Selectores CSS  
 https://css4-selectors.com/selectors/  
-
+[Nomenclatura BEM Modificador de Bloques de Elementos (Block Element Modifier)
+](https://webdesign.tutsplus.com/es/articles/an-introduction-to-the-bem-methodology--cms-19403)  
 ## FlexBox - Grid
 https://www.smashingmagazine.com/2016/11/css-grids-flexbox-box-alignment-new-layout-standard/ 
 https://codepip.com/games/grid-garden/  
@@ -64,6 +65,7 @@ https://www.sliderrevolution.com/resources/css-animation-examples/
 https://codepen.io/levineuland/pen/AmwCL  
 https://codepen.io/scoooooooby/pen/pecdI  
 https://codepen.io/marianab/pen/XPOQaR  
+[Rick y Morty CSS](https://www.youtube.com/watch?v=ZWIgWulXQFg)
 
 ## Tipografías  
 https://fonts.google.com/ 
@@ -72,11 +74,7 @@ https://fonts.google.com/
 # Javascript  
 https://standardjs.com/rules.html  
 
-
-## Libros  
-http://speakingjs.com/es5/index.html  
-
-## Librerías  
+## Frameworks Librerías  
 https://emberjs.com/  
 https://svelte.dev/  
 https://github.com/pugjs/pug  
@@ -84,17 +82,33 @@ https://dojo.io/
 https://protype.js.org/  
 https://d3js.org/  
 http://velocityjs.org/ 
+[ViteJS](https://vitejs.dev/) 
+https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme
+
+## Recursos   
+http://speakingjs.com/es5/index.html  
+https://github.com/30-seconds/30-seconds-of-code  
+https://github.com/TrainingByPackt/Professional-JavaScript  
+
+## Cursos  
+https://manz.dev/  
+https://lenguajejs.com/javascript/
+
 
 ## Plataformas Code Sharing  
 https://codepen.io/trending  
 https://replit.com/  
 
+# Utilidades  
+[Servidor Prepos](https://prepros.io/)
+http://koala-app.com/
 
 # Accesibilidad
 ## Herramientas  
 [Validador W3.org](https://validator.w3.org/#validate_by_input)  
 [Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)  
 [What is my viewport](https://whatismyviewport.com/)  
+https://web.dev/measure/
 
 # Imágenes
 [Especificación Webp de Google](https://developers.google.com/speed/webp)  
@@ -110,8 +124,6 @@ https://www.pexels.com/
 https://pixabay.com/es/videos/  
 ## Audio  
 https://www.bensound.com/    
-
-
 
 # FrontEnd  
 
@@ -132,7 +144,10 @@ https://caniuse.com/
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
 [Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+[CSS Peak](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek  )
 
+
+#### Temas
 https://docs.emmet.io/abbreviations/syntax/  
 
 ### Atom  
