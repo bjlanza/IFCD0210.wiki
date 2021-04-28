@@ -5,6 +5,7 @@ https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
 ## Principios Sólidos (SOLID)  
 https://www.genbeta.com/desarrollo/solid-cinco-principios-basicos-de-diseno-de-clases  
+https://dev.to/victorpinzon198/solid-principio-de-sustitucion-de-liskov-4hne  
 
 ## Principio KISS  
 El principio KISS establece que la mayoría de sistemas funcionan mejor si se mantienen simples que si se hacen complejos; por ello, la simplicidad debe ser mantenida como un objetivo clave del diseño, y cualquier complejidad accidental debe ser evitada.  
