@@ -8,13 +8,7 @@ https://www.leonoticias.com/leon/softwareone-creara-leon-hub-desarrollo-aplicaci
 ## 21/04/25 - Cursos
 https://capacitateparaelempleo.org/
 
-Cursos HTML, CSS, JavaScript  
-https://www.chollometro.com/visit/threaddesc/561125/752169  
-https://www.chollometro.com/visit/threaddesc/561125/752166  
-https://www.chollometro.com/visit/threaddesc/561125/752167  
-HTML, CSS  
-https://www.chollometro.com/visit/threaddesc/561125/752357    
-https://www.chollometro.com/visit/threaddesc/561125/752356  
+
 
 Cursos Gratis  
 [Building Modern Python Apps](https://www.coursera.org/learn/building-modern-python-applications-on-aws) - Curso Gratis hasta 30/4  
