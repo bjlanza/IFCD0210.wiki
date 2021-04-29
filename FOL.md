@@ -25,10 +25,10 @@ https://www.lanuevacronica.com/castro-el-sector-tic-necesitara-mas-espacio-y-mas
 
 ## Mercado Laboral  
 https://www.businessinsider.es/trabajadores-ciberseguridad-espana-niegan-brecha-talento-840301  
-https://blog.infoempleo.com/a/job-hopping-saltar-empleo/  ´
-https://blogs.elconfidencial.com/tecnologia/tribuna/2021-04-13/programador-software-consultoria-producto-universidad_3030868/  
+https://blog.infoempleo.com/a/job-hopping-saltar-empleo/   
+https://blogs.elconfidencial.com/tecnologia/tribuna/2021-04-13/programador-software-consultoria-producto-universidad_3030868/   
 
 ### Salarios
 https://keepcoding.io/blog/cuanto-gana-un-desarrollador-en-espana/  
-https://www.michaelpage.es/sites/michaelpage.es/files/estudio_remuneracion_tecnologia_2021.pdf
+https://www.michaelpage.es/sites/michaelpage.es/files/estudio_remuneracion_tecnologia_2021.pdf  
 
