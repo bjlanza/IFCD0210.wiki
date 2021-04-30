@@ -73,6 +73,9 @@ https://fonts.google.com/
 
 # Javascript  
 https://standardjs.com/rules.html  
+https://262.ecma-international.org/  
+https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md  
+
 
 ## Frameworks Librerías  
 https://emberjs.com/  
@@ -89,6 +92,11 @@ https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme
 http://speakingjs.com/es5/index.html  
 https://github.com/30-seconds/30-seconds-of-code  
 https://github.com/TrainingByPackt/Professional-JavaScript  
+
+### Ejercicios  
+https://github.com/getify/You-Dont-Know-JS  
+https://ydkjs-exercises.com/  
+https://github.com/CodeYourFuture/js-exercises  
 
 ## Cursos  
 https://manz.dev/  
@@ -108,7 +116,12 @@ http://koala-app.com/
 [Validador W3.org](https://validator.w3.org/#validate_by_input)  
 [Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)  
 [What is my viewport](https://whatismyviewport.com/)  
-https://web.dev/measure/
+https://web.dev/measure/  
+
+# Ecommerce  
+https://www.prestashop.com/es  
+https://magento.com/es  
+https://www.shopify.es/  
 
 # Imágenes
 [Especificación Webp de Google](https://developers.google.com/speed/webp)  
