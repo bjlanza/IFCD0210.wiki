@@ -41,8 +41,9 @@ https://htmlcheatsheet.com/css/
 https://css4-selectors.com/selectors/  
 [Nomenclatura BEM Modificador de Bloques de Elementos (Block Element Modifier)
 ](https://webdesign.tutsplus.com/es/articles/an-introduction-to-the-bem-methodology--cms-19403)  
+  
 ## FlexBox - Grid
-https://www.smashingmagazine.com/2016/11/css-grids-flexbox-box-alignment-new-layout-standard/ 
+https://www.smashingmagazine.com/2016/11/css-grids-flexbox-box-alignment-new-layout-standard/  
 https://codepip.com/games/grid-garden/  
 https://www.smashingmagazine.com/2013/05/centering-elements-with-flexbox/   
 
@@ -65,10 +66,10 @@ https://www.sliderrevolution.com/resources/css-animation-examples/
 https://codepen.io/levineuland/pen/AmwCL  
 https://codepen.io/scoooooooby/pen/pecdI  
 https://codepen.io/marianab/pen/XPOQaR  
-[Rick y Morty CSS](https://www.youtube.com/watch?v=ZWIgWulXQFg)
+[Rick y Morty CSS](https://www.youtube.com/watch?v=ZWIgWulXQFg)  
 
 ## Tipografías  
-https://fonts.google.com/ 
+https://fonts.google.com/  
 
 
 # Javascript  
@@ -156,8 +157,10 @@ https://caniuse.com/
 # Programación General  
 ## IDE - Entornos de desarrollo  
 https://www.slant.co/topics/1686/~best-javascript-ides-or-editors  
+
 ### Visual Studio Code  
 [Visual Studio Code](https://code.visualstudio.com/)  
+
 #### Extensiones VS Code  
 [Paquete Traducir al Español VSCode](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)  
 [Auto Rename Tags](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)  
@@ -166,10 +169,11 @@ https://www.slant.co/topics/1686/~best-javascript-ides-or-editors
 [Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 [CSS Peak](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek  )
-
+https://docs.emmet.io/abbreviations/syntax/   
 
 #### Temas
-https://docs.emmet.io/abbreviations/syntax/  
+
+https://marketplace.visualstudio.com/items?itemName=naumovs.theme-oceanicnext  
 
 ### Atom  
 https://atom.io/   
