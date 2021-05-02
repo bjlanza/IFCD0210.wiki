@@ -155,6 +155,7 @@ https://caniuse.com/
 
 # Programación General  
 ## IDE - Entornos de desarrollo  
+https://www.slant.co/topics/1686/~best-javascript-ides-or-editors  
 ### Visual Studio Code  
 [Visual Studio Code](https://code.visualstudio.com/)  
 #### Extensiones VS Code  
