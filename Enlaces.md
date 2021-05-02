@@ -92,6 +92,8 @@ https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme
 http://speakingjs.com/es5/index.html  
 https://github.com/30-seconds/30-seconds-of-code  
 https://github.com/TrainingByPackt/Professional-JavaScript  
+https://github.com/sudheerj/javascript-interview-questions  
+https://github.com/leonardomso/33-js-concepts  
 
 ### Ejercicios  
 https://github.com/getify/You-Dont-Know-JS  
@@ -106,6 +108,11 @@ https://lenguajejs.com/javascript/
 ## Plataformas Code Sharing  
 https://codepen.io/trending  
 https://replit.com/  
+
+# Deno
+
+# TypeScript  
+
 
 # Utilidades  
 [Servidor Prepos](https://prepros.io/)
