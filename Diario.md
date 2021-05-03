@@ -31,6 +31,15 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/05/04  
+
+
+# 2021/05/03  
+Entrega PenDrives 128 Gb.  
+https://www.youtube.com/watch?v=oVZBApbB1_8&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=21&ab_channel=DorianDesings  
+https://www.w3schools.com/JsrEF/jsref_constructor_class.asp  
+
+
 # 2021/04/27  
   ![varlet](https://user-images.githubusercontent.com/4384524/116123586-76fc1e80-a6c3-11eb-9da9-75c8bd588959.PNG)  
 https://cybmeta.com/var-let-y-const-en-javascript  
