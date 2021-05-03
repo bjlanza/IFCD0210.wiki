@@ -32,12 +32,20 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/05/04  
-
+https://medium.com/@manjuladube/understanding-deep-and-shallow-copy-in-javascript-13438bad941c  
+https://sergiocarracedo.es/deep-cloning-objects-in-javascript/  
+https://javascript.plainenglish.io/how-to-deep-copy-objects-and-arrays-in-javascript-7c911359b089  
+https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
+https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
 
 # 2021/05/03  
 Entrega PenDrives 128 Gb.  
 https://www.youtube.com/watch?v=oVZBApbB1_8&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=21&ab_channel=DorianDesings  
 https://www.w3schools.com/JsrEF/jsref_constructor_class.asp  
+https://www.w3schools.com/JS/js_object_constructors.asp  
+
+# 2021/04/28   
+https://uniwebsidad.com/libros/javascript/capitulo-4/funciones  
 
 
 # 2021/04/27  
