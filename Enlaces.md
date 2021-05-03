@@ -22,6 +22,7 @@ https://codeburst.io/mega-full-stack-resource-guide-ad65b6c6e4a3
 https://github.com/FrontendMasters/front-end-handbook-2017/blob/master/learning/html-css.md  
 https://javascript.plainenglish.io/kickstart-your-web-development-journey-in-2021-with-these-free-resources-b6a315289952  
 https://coder-coder.com/learn-web-development/  
+https://javascript.plainenglish.io/ultimate-web-developer-roadmap-for-2021-6758edd0bd3f  
 
 ## Referencia HTML  
 [Wikipedia :es: - World Wide Web](https://es.wikipedia.org/wiki/World_Wide_Web)  
@@ -168,11 +169,11 @@ https://www.slant.co/topics/1686/~best-javascript-ides-or-editors
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)  
 [Live Server Ritwickdey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
-[CSS Peak](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek  )
+[CSS Peak](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
+[Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
 https://docs.emmet.io/abbreviations/syntax/   
 
 #### Temas
-
 https://marketplace.visualstudio.com/items?itemName=naumovs.theme-oceanicnext  
 
 ### Atom  
