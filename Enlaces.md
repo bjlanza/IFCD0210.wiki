@@ -192,10 +192,14 @@ https://profile.es/blog/patrones-de-diseno-de-software/
 https://tuprogramas.com/que-son-los-patrones-de-diseno-de-software/  
 https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_facade_1014  
 
+# Otros Lenguajes Programación  
+## Python  
 
-# Python  
+## PHP  
 
-# PHP  
+## Rust  
+https://www.genbeta.com/desarrollo/rust-se-consolida-como-lenguaje-programacion-facebook-se-suma-a-su-fundacion-microsoft-lanza-rust-for-windows  
+https://www.genbeta.com/desarrollo/javascript-tiene-comunidad-casi-14-millones-programadores-mitad-todos-desarrolladores-mundo  
 
 # Markdown  
 [Markdown TOC](https://luciopaiva.com/markdown-toc/)  
