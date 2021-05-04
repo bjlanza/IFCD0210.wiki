@@ -31,6 +31,16 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/05/06  
+# 2021/05/05  
+``` javascript
+A named function declaration: function one(...) {...}
+An anonymous function expression: var two = function(...) {...}
+A named function expression: var three = function someName(...) {...}
+An immediately-invoked expression: var four = (function() { ...; return function(...) {...}; })()
+A function constructor: var five = new Function(...)
+The new style, an arrow function: var six = (...) => {...}
+```
 # 2021/05/04  
 https://medium.com/@manjuladube/understanding-deep-and-shallow-copy-in-javascript-13438bad941c  
 https://sergiocarracedo.es/deep-cloning-objects-in-javascript/  
