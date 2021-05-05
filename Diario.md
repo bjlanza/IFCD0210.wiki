@@ -32,6 +32,8 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/05/06  
+https://github.com/DorianDesings/js2018  
+
 # 2021/05/05  
 ``` javascript
 A named function declaration: function one(...) {...}
