@@ -33,6 +33,7 @@
 
 # 2021/05/06  
 https://github.com/DorianDesings/js2018  
+https://materials.campus.uoc.edu/daisy/Materials/PID_00220496/html5/PID_00220496.html  
 
 # 2021/05/05  
 ``` javascript
