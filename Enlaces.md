@@ -42,6 +42,7 @@ https://htmlcheatsheet.com/css/
 https://css4-selectors.com/selectors/  
 [Nomenclatura BEM Modificador de Bloques de Elementos (Block Element Modifier)
 ](https://webdesign.tutsplus.com/es/articles/an-introduction-to-the-bem-methodology--cms-19403)  
+https://code.tutsplus.com/es/tutorials/the-30-css-selectors-you-must-memorize--net-16048  
   
 ## FlexBox - Grid
 https://www.smashingmagazine.com/2016/11/css-grids-flexbox-box-alignment-new-layout-standard/  
@@ -71,6 +72,8 @@ https://codepen.io/marianab/pen/XPOQaR
 
 ## Tipografías  
 https://fonts.google.com/  
+https://www.slant.co/topics/67/~best-programming-fonts  
+https://github.com/tonsky/FiraCode  - Fuente con ligaduras.  
 
 
 # Javascript  
@@ -90,6 +93,19 @@ http://velocityjs.org/
 [ViteJS](https://vitejs.dev/) 
 https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme
 
+## Guías de Estilo
+https://github.com/airbnb/javascript  
+https://github.com/paolocarrasco/javascript-style-guide  
+https://google.github.io/styleguide/jsguide.html  
+https://www.w3schools.com/js/js_conventions.asp  
+
+## Eventos  
+https://developer.mozilla.org/es/docs/Web/Events  
+https://developer.mozilla.org/es/docs/Learn/JavaScript/Building_blocks/Events  
+https://javascript.info/bubbling-and-capturing  
+https://www.kuworking.com/blog/javascript-que-es-event-bubbling/  
+
+
 ## Recursos   
 http://speakingjs.com/es5/index.html  
 https://github.com/30-seconds/30-seconds-of-code  
@@ -101,10 +117,12 @@ https://github.com/leonardomso/33-js-concepts
 https://github.com/getify/You-Dont-Know-JS  
 https://ydkjs-exercises.com/  
 https://github.com/CodeYourFuture/js-exercises  
+https://www.w3resource.com/javascript-exercises/fundamental/index.php  
 
-## Cursos  
+## Cursos JS  
 https://manz.dev/  
 https://lenguajejs.com/javascript/
+https://javascript.info/  
 
 
 ## Plataformas Code Sharing  
