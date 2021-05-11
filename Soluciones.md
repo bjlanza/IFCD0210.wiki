@@ -280,10 +280,13 @@ showGender()
       <ul id="hobbies"></ul>
     </div>
 
+    <div id="libros">
+      <p id="librofav"></p>
+    </div>
+
     <script src="scripts.js"></script>
   </body>
 </html>
-
 
 ```
 ``` javascript
@@ -300,12 +303,32 @@ const ciudad = document.getElementById("datciudad");
 const mascota = document.getElementById("datmascota");
 
 const divhobbies = document.getElementById("hobbies");
+
 //Asignaciones elementos
 nombre.textContent = "Borja";
 apellido.textContent = "Lanza";
 edad.textContent = "40";
 ciudad.textContent = "León";
 mascota.textContent = "Firulais";
+
+//Objetos
+
+const librofav = {
+  titulo: "Dune",
+  autor: "Frank Herbert",
+  paginas: 600,
+  genero: "scifi",
+  img: "http://ecx.images-amazon.com/images/I/41j2ODGkJDL._AA115_.jpg",
+  alreadyRead: true,
+};
+
+const plibrofav = document.getElementById("librofav");
+plibrofav.innerHTML = `Mi libro favorito es <strong> ${librofav.titulo}</strong> escrito por ${librofav.autor}`;
+
+const portada = document.createElement("img");
+portada.src = librofav.img;
+plibrofav.appendChild(portada);
+//Funciones
 
 const rellenarHobbies = () => {
   const fragment = document.createDocumentFragment();
@@ -319,4 +342,5 @@ const rellenarHobbies = () => {
 };
 
 rellenarHobbies();
+
 ```
