@@ -253,3 +253,70 @@ const showGender = () => {
 //showAuthors()
 showGender()
 ```
+### Ejercicio Clase
+``` html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practica</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <h1 id="titdatos">Datos personales</h1>
+      <ul>
+        <li class="datos" id="datnombre">Borja</li>
+        <li class="datos" id="datapellido"></li>
+        <li class="datos" id="datedad"></li>
+        <li class="datos" id="datciudad"></li>
+        <li class="datos" id="datmascota"></li>
+      </ul>
+    </section>
+
+    <div>
+      <ul id="hobbies"></ul>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
+
+```
+``` javascript
+console.log("funciona");
+//Declaraciones Variables
+
+const hobbies = ["Juegos", "Perros", "Series", "Leer"];
+
+//Declaraciones de elementos
+const nombre = document.getElementById("datnombre");
+const apellido = document.getElementById("datapellido");
+const edad = document.getElementById("datedad");
+const ciudad = document.getElementById("datciudad");
+const mascota = document.getElementById("datmascota");
+
+const divhobbies = document.getElementById("hobbies");
+//Asignaciones elementos
+nombre.textContent = "Borja";
+apellido.textContent = "Lanza";
+edad.textContent = "40";
+ciudad.textContent = "León";
+mascota.textContent = "Firulais";
+
+const rellenarHobbies = () => {
+  const fragment = document.createDocumentFragment();
+
+  for (const hobbie of hobbies) {
+    const itemList = document.createElement("LI");
+    itemList.textContent = hobbie;
+    fragment.appendChild(itemList);
+  }
+  divhobbies.appendChild(fragment);
+};
+
+rellenarHobbies();
+```
