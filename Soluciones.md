@@ -344,3 +344,357 @@ const rellenarHobbies = () => {
 rellenarHobbies();
 
 ```
+
+## Ejercicio Repaso hasta ejercicio 5
+
+``` html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="navegacion">
+      <nav>
+        <ul class="navegacion">
+          <li class="navegacion"><a href="#footer">Pie</a></li>
+          <li class="navegacion">
+            <a href="http://www.google.es" target="_blank">Google</a>
+          </li>
+          <li class="navegacion">
+            <a href="mailto:bjlanza@gmail.com">Correo</a>
+          </li>
+          <li class="navegacion"><a href="#">Enlace Vacio</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div id="tabla">
+      <table class="estilostabla">
+        <thead>
+          <tr>
+            <th colspan="6">Results</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>No</td>
+            <td>Competition</td>
+            <td>John</td>
+            <td>Adam</td>
+            <td>Robert</td>
+            <td>Paul</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Swimming</td>
+            <td>1:30</td>
+            <td>2:05</td>
+            <td>1:15</td>
+            <td>1:41</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td colspan="5">Running</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Shooting</td>
+            <td>70%</td>
+            <td>55%</td>
+            <td colspan="2">90%</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="form">
+      <form action="post">
+        <fieldset>
+          <legend>Datos Personales</legend>
+          <input type="text" name="nombre" id="fname" required /><br />
+          <input type="text" name="apellio" id="fsurname" value="Borja" /><br />
+          <textarea
+            name="areatexto"
+            id="fareatext"
+            cols="30"
+            rows="10"
+            autofocus
+          ></textarea
+          ><br />
+          <input type="tel" name="phone" id="fphone" /><br />
+          <input type="file" name="fichero" id="ffile" /><br />
+          <label for="genero">Sexo</label>
+          <input type="radio" name="genero" id="fmasc" value="masculino" />
+          <input type="radio" name="genero" id="ffem" value="femenino" />
+          <input type="radio" name="genero" id="fother" value="nc" /><br />
+        </fieldset>
+        <label for="fperro">Perro</label>
+        <input type="checkbox" name="mascotas" id="fperro" value="perro" />
+        <label for="fgato">Gato</label>
+        <input type="checkbox" name="mascotas" id="fgato" value="gato" />
+        <input
+          type="checkbox"
+          name="mascotas"
+          id="fotros"
+          value="otros"
+        /><br />
+        <label for="fcoche">Coche</label>
+        <select name="coche" id="fcoche">
+          <option value="ferrari">Ferrari</option>
+          <option value="lamborgini">Lamborgini</option>
+          <option value="porsche" selected>Porsche</option></select
+        ><br />
+        <input type="password" name="password" id="fpass" /><br />
+        <input type="submit" value="Enviar" /><br />
+      </form>
+    </div>
+    <div id="multimedia">
+      <!-- Me da problemas en Javascript -->
+      <!-- <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/U329pKWKqWw"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe> -->
+    </div>
+    <footer id="footer">
+      <address>
+        <strong>Dirección:</strong> Calle de las Campanillas, 26, <br />
+        24008 León, Spain
+        <strong> +34 987 87 64 34</strong>
+      </address>
+    </footer>
+    <div id="javascript">
+      <ul id="ejercicio4"></ul>
+    </div>
+    <script src="scripts.js"></script>
+    
+  </body>
+</html>
+
+```  
+``` css
+* {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  color: black;
+  padding: 2px;
+}
+p {
+  font-size: 14px;
+  color: rgba(127, 233, 27);
+}
+#especial {
+  color: hsl(12, 214, 30);
+  text-decoration: underline;
+}
+
+h1 h2 {
+  color: rgba(34, 0, 234, 0.4);
+}
+.subrayado {
+  color: #ff3434;
+  text-decoration: underline;
+}
+a:link {
+  color: darkgreen;
+  text-decoration: none;
+  font-weight: lighter;
+}
+a:hover {
+  color: rgb(200, 47, 47);
+  text-decoration: underline dashed;
+  font-weight: bold;
+}
+a:active {
+  color: #ff00ff;
+  text-decoration: underline wavy;
+}
+a:visited {
+  color: hsl(51, 100, 50);
+}
+
+table.estilostabla {
+  border: 1px solid #1c6ea4;
+  background-color: #ee4dc6;
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+table.estilostabla td,
+table.estilostabla th {
+  border: 1px solid #aaaaaa;
+  padding: 3px 2px;
+}
+table.estilostabla tbody td {
+  font-size: 13px;
+}
+table.estilostabla tr:nth-child(even) {
+  background: #f5a3ed;
+}
+table.estilostabla thead {
+  background: #a41197;
+  background: -moz-linear-gradient(top, #bb4cb1 0%, #ad28a1 66%, #a41197 100%);
+  background: -webkit-linear-gradient(
+    top,
+    #bb4cb1 0%,
+    #ad28a1 66%,
+    #a41197 100%
+  );
+  background: linear-gradient(to bottom, #bb4cb1 0%, #ad28a1 66%, #a41197 100%);
+  border-bottom: 2px solid #444444;
+}
+table.estilostabla thead th {
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+  border-left: 2px solid #d0e4f5;
+}
+table.estilostabla thead th:first-child {
+  border-left: none;
+}
+
+table.estilostabla tfoot td {
+  font-size: 14px;
+}
+table.estilostabla tfoot .links {
+  text-align: right;
+}
+table.estilostabla tfoot .links a {
+  display: inline-block;
+  background: #1c6ea4;
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 5px;
+}
+
+ul.navegacion {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li.navegacion {
+  float: left;
+}
+
+li.navegacion a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change the link color to #111 (black) on hover */
+li.navegacion a:hover {
+  background-color: #111;
+}
+
+input[type="text"] {
+  background-color: rgba(255, 255, 255, 0.746);
+  background-image: url("searchicon.png");
+  background-position: 10px 10px;
+  background-repeat: no-repeat;
+  padding-left: 10px;
+  border: dashed;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  resize: none;
+}
+
+```  
+``` Javascript
+//Ejercicio 1
+console.log("Hola Mundo");
+
+const divJS = document.getElementById("javascript");
+
+// Ejercicio 2
+const concatenarStrings = (cadena1, cadena2) => {
+  let mensaje = "";
+  mensaje = cadena1 + " " + cadena2;
+  console.log(mensaje.toLowerCase());
+};
+
+concatenarStrings("Hola", "Mundo");
+
+// Ejercicio 3
+const compararNumeros = () => {
+  let num1 = parseInt(prompt("Introduce numero1"));
+  let num2 = parseInt(prompt("Introduce numero2"));
+
+  if (num1 === num2) {
+    alert(`${num1} es igual a ${num2}`);
+  } else if (num1 > num2) {
+    alert(`${num1} es mayor que ${num2}`);
+  } else {
+    alert(`${num1} es menor que ${num2}`);
+  }
+};
+
+// Ejercicio 4
+//Declaro el array con los deportes
+const deportes = ["baloncesto", "tenis", "volleyball", "futbol", "pingpong"];
+// Creo un fragmento para añadir los LI que hago
+const fragment = document.createDocumentFragment();
+
+//Uso un bucle for porque es un numero limitado de elementos
+//Uso un bucleo for of porque iterar todo el array
+for (const deporte of deportes) {
+  //Para cada item creo un LI
+  const itemList = document.createElement("LI");
+  //Igualo el contenido del LI a al deporte (String) correspondiente
+  itemList.textContent = deporte;
+  //Añado el LI al Fragmento
+  fragment.appendChild(itemList);
+}
+
+// Obtengo el UL donde voy inserlar los LI
+const ulEjer4 = document.getElementById("ejercicio4");
+//Inserto el fragmento
+ulEjer4.appendChild(fragment);
+
+// Ejercicio 5
+const peliculaFav = {
+  title: "Baby Driver",
+  director: "Mustang",
+  year: 1969,
+  duration: 145,
+  img: "https://www.nacionrex.com/__export/1513982279509/sites/debate/img/2017/12/22/baby_driver_poster.jpg_458947530.jpg",
+  genre: "scifi",
+};
+
+const parrafoPelicula = document.createElement("P");
+parrafoPelicula.innerHTML = `Mi película favorita es <strong>${peliculaFav.title}</strong> cuyo director es <em>${peliculaFav.director}
+</em> su duraccion es <span class="pelicula">${peliculaFav.duration}</span><br>
+<img src="${peliculaFav.img}" alt="${peliculaFav.title}">
+`;
+
+divJS.appendChild(parrafoPelicula);
+
+```
