@@ -480,12 +480,24 @@ rellenarHobbies();
     </footer>
     <div id="javascript">
       <ul id="ejercicio4"></ul>
+
+      <button id="button">Funcion 2</button>
+
+      <div id="gallery">
+        <div>Item 1</div>
+        <div>Item 2</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 5</div>
+        <div>Item 6</div>
+        <div>Item 7</div>
+        <div>Item 8</div>
+        <div>Item 9</div>
+      </div>
     </div>
     <script src="scripts.js"></script>
-    
   </body>
 </html>
-
 ```  
 ``` css
 * {
@@ -496,7 +508,7 @@ rellenarHobbies();
 }
 p {
   font-size: 14px;
-  color: rgba(127, 233, 27);
+  color: rgb(111, 0, 255);
 }
 #especial {
   color: hsl(12, 214, 30);
@@ -626,6 +638,24 @@ textarea {
   background-color: #f8f8f8;
   resize: none;
 }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+}
+
+.gallery__item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.red {
+  background: red;
+}
+
 
 ```  
 ``` Javascript
@@ -658,43 +688,93 @@ const compararNumeros = () => {
 };
 
 // Ejercicio 4
-//Declaro el array con los deportes
-const deportes = ["baloncesto", "tenis", "volleyball", "futbol", "pingpong"];
-// Creo un fragmento para añadir los LI que hago
-const fragment = document.createDocumentFragment();
 
-//Uso un bucle for porque es un numero limitado de elementos
-//Uso un bucleo for of porque iterar todo el array
-for (const deporte of deportes) {
-  //Para cada item creo un LI
-  const itemList = document.createElement("LI");
-  //Igualo el contenido del LI a al deporte (String) correspondiente
-  itemList.textContent = deporte;
-  //Añado el LI al Fragmento
-  fragment.appendChild(itemList);
-}
+const rellenarUl = () => {
+  //Declaro el array con los deportes
+  const deportes = ["baloncesto", "tenis", "volleyball", "futbol", "pingpong"];
+  // Creo un fragmento para añadir los LI que hago
+  const fragment = document.createDocumentFragment();
 
-// Obtengo el UL donde voy inserlar los LI
-const ulEjer4 = document.getElementById("ejercicio4");
-//Inserto el fragmento
-ulEjer4.appendChild(fragment);
+  //Uso un bucle for porque es un numero limitado de elementos
+  //Uso un bucleo for of porque iterar todo el array
+  for (const deporte of deportes) {
+    //Para cada item creo un LI
+    const itemList = document.createElement("LI");
+    //Igualo el contenido del LI a al deporte (String) correspondiente
+    itemList.textContent = deporte;
+    //Añado el LI al Fragmento
+    fragment.appendChild(itemList);
+  }
 
-// Ejercicio 5
-const peliculaFav = {
-  title: "Baby Driver",
-  director: "Mustang",
-  year: 1969,
-  duration: 145,
-  img: "https://www.nacionrex.com/__export/1513982279509/sites/debate/img/2017/12/22/baby_driver_poster.jpg_458947530.jpg",
-  genre: "scifi",
+  // Obtengo el UL donde voy inserlar los LI
+  const ulEjer4 = document.getElementById("ejercicio4");
+  //Inserto el fragmento
+  ulEjer4.appendChild(fragment);
 };
 
-const parrafoPelicula = document.createElement("P");
-parrafoPelicula.innerHTML = `Mi película favorita es <strong>${peliculaFav.title}</strong> cuyo director es <em>${peliculaFav.director}
+//rellenarUl();
+
+// Ejercicio 5
+
+const rellenarPeliFav = () => {
+  const peliculaFav = {
+    title: "Baby Driver",
+    director: "Mustang",
+    year: 1969,
+    duration: 145,
+    img: "https://www.nacionrex.com/__export/1513982279509/sites/debate/img/2017/12/22/baby_driver_poster.jpg_458947530.jpg",
+    genre: "scifi",
+  };
+
+  const parrafoPelicula = document.createElement("P");
+  parrafoPelicula.innerHTML = `Mi película favorita es <strong>${peliculaFav.title}</strong> cuyo director es <em>${peliculaFav.director}
 </em> su duraccion es <span class="pelicula">${peliculaFav.duration}</span><br>
 <img src="${peliculaFav.img}" alt="${peliculaFav.title}">
 `;
 
-divJS.appendChild(parrafoPelicula);
+  divJS.appendChild(parrafoPelicula);
+};
+
+//rellenarPeliFav();
+
+// Ejercicio 6
+
+class Figura {
+  constructor(tipo, altura, anchura) {
+    this.tipo = tipo;
+    this.altura = altura;
+    this.anchura = anchura;
+  }
+
+  calcularArea() {
+    return this.altura * this.anchura;
+  }
+  imprimir() {
+    return `Soy un ${this.tipo} mi anchura es ${this.anchura} y mi altura es ${this.altura}.`;
+  }
+}
+
+const rectangulo = new Figura("rectangulo", 12, 48);
+
+const parrafoObjeto = document.createElement("P");
+
+let mensajeObjeto = rectangulo.imprimir();
+mensajeObjeto += ` mi area es igual a ${rectangulo.calcularArea()}`;
+parrafoObjeto.textContent = mensajeObjeto;
+
+divJS.appendChild(parrafoObjeto);
+
+//Ejercicio 7
+const gallery = document.getElementById("gallery");
+gallery.addEventListener("click", (e) => {
+  e.target.classList.add("red");
+});
+
+//Ejercicio 8
+const button = document.getElementById("button");
+
+button.addEventListener("click", (e) => {
+  compararNumeros();
+});
 
 ```
