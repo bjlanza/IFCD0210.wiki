@@ -145,7 +145,25 @@ http://koala-app.com/
 [Validador W3.org](https://validator.w3.org/#validate_by_input)  
 [Lighthouse - Google](https://developers.google.com/web/tools/lighthouse)  
 [What is my viewport](https://whatismyviewport.com/)  
+https://www.powermapper.com/products/sortsite/checks/accessibility-checks/  
+https://wave.webaim.org/  
+https://www.wuhcag.com/  
 https://web.dev/measure/  
+
+## Accessible Rich Internet Applications (ARIA) 
+https://www.w3.org/TR/html-aria/  
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-label_attribute  
+## Contraste  
+https://contrast-ratio.com/  
+https://www.joedolson.com/tools/color-contrast.php  
+https://www.w3.org/WAI/standards-guidelines/wcag/   
+https://colorable.jxnblk.com/001366/5eff00  
+## Checklists  
+http://webaccessibilitychecklist.com/  
+
+## Tipografía  
+https://medium.com/the-readability-group/a-guide-to-understanding-what-makes-a-typeface-accessible-and-how-to-make-informed-decisions-9e5c0b9040a0  
+https://brailleinstitute.org/freefont  
 
 # Ecommerce  
 https://www.prestashop.com/es  
@@ -164,6 +182,7 @@ https://es.videezy.com/
 https://dareful.com/  
 https://www.pexels.com/  
 https://pixabay.com/es/videos/  
+
 ## Audio  
 https://www.bensound.com/    
 
