@@ -34,8 +34,15 @@ https://es.wikipedia.org/wiki/Colores_web
 focus
 
 1
-Crear la siguienta tabla con la estructura definida en la imagen - 0.5
+Crear la siguiente tabla con la estructura definida en la imagen - 0.5
+https://www.tablesgenerator.com/html_tables
+
+![](https://camo.githubusercontent.com/ea4df91dd35f7362e8612312238aac2643ce017a3a51bb43152c9b1ae98d078f/68747470733a2f2f726576697374616564752e636f2f77702d636f6e74656e742f75706c6f6164732f323031382f31312f686f726172696f2d64652d636c617365322e6a7067)
+
+https://divtable.com/table-styler/
 Aplicar estilos para que la apariencia de la tabla quede igual - 0.5
+
+
 
 1
 Crea el siguiente formulario
