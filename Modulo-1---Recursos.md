@@ -19,3 +19,6 @@ https://vod-progressive.akamaized.net/exp=1620929817~acl=%2Fvimeo-prod-skyfire-s
 <meta name="author" content="Alumno Brillante">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
+
+# Accesibilidad  
+https://webaim.org/resources/contrastchecker/   
