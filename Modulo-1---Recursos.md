@@ -17,6 +17,10 @@ Cita
 Un poco más de persistencia, un poco más de esfuerzo, y lo que parecía irremediablemente un fracaso puede convertirse en un éxito glorioso (Elbert Hubbard)
 ```
 
+# Imágenes
+## Portada Libro  
+https://edit.org/images/cat/portadas-libros-big-2019101610.jpg  
+
 # Tablas  
 [Generador de Tablas](https://www.tablesgenerator.com/html_tables)  
 [Estilos Tabla](https://divtable.com/table-styler/)   
@@ -34,7 +38,13 @@ https://freemusicarchive.org/curator/Creative_Commons/
 
 # Video  
  
-https://vod-progressive.akamaized.net/exp=1620929817~acl=%2Fvimeo-prod-skyfire-std-us%2F01%2F2775%2F21%2F538877060%2F2554448076.mp4~hmac=61d5c8c8a02046336d72ff6ec23e884e30d9c3f2829c884d30aaa5521874019f/vimeo-prod-skyfire-std-us/01/2775/21/538877060/2554448076.mp4?filename=Waves+-+70796.mp4
+* Ve a https://pixabay.com/es/videos/  
+* Selecciona el video que quieres  
+* Pulsa descarga gratuita   
+* Selecciona una resolución pequeña no superior a 1200px  
+* Dale a Abrir  
+* Copia la dirección rara del navegador  
+* Usala como src del video  
 
 
 
