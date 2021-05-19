@@ -25,16 +25,19 @@ https://edit.org/images/cat/portadas-libros-big-2019101610.jpg
 [Generador de Tablas](https://www.tablesgenerator.com/html_tables)  
 [Estilos Tabla](https://divtable.com/table-styler/)   
 
+
+
+# Atajos Abreviaciones 
+https://docs.emmet.io/cheat-sheet/
+
+
+
+
 # Audio  
 https://www.bensound.com/bensound-music/bensound-creativeminds.mp3 
 
-Atajos Abreviaciones - https://docs.emmet.io/cheat-sheet/
-
-https://creativecommons.org/about/program-areas/arts-culture/arts-culture-resources/legalmusicforvideos/
-https://freemusicarchive.org/curator/Creative_Commons/
-
-
-
+https://creativecommons.org/about/program-areas/arts-culture/arts-culture-resources/legalmusicforvideos/  
+https://freemusicarchive.org/curator/Creative_Commons/  
 
 # Video  
  
