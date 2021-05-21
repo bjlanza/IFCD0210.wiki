@@ -33,6 +33,7 @@
 
 # 2021/05/21  
 https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
+https://desarrollodea-hz88073.slack.com/join/shared_invite/zt-qrkn9a81-TN0TeCX3m1BKdtSZn53Ezg#/shared-invite/email  
 
 # 2021/05/20  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
