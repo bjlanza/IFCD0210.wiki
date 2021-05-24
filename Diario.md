@@ -32,11 +32,20 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/05/24  
+Orientación a objetos  
+
+[Método Científico - Charles Chaplin - Tiempos Modernos  - YouTube](https://www.youtube.com/watch?v=8MImi9kWDL8)
+
+
+# 2021/05/24  
 ## V.U.C.A    
 https://empresas.infoempleo.com/hrtrends/entorno-vuca  
 
-##
- Agildad
+## Agilidad  
+[Canal Youtube Javier Garzas - Agilidad](https://www.youtube.com/channel/UCSdjrn9u1AiXQdopOQvl6kg)  
+Diagrama Burndown Chart  
+https://upload.wikimedia.org/wikipedia/commons/2/23/EjemploDeDiagramaBurnDown.svg  
+https://programacionymas.com/blog/scrum-burndown-chart  
 
 # 2021/05/21  
 https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
