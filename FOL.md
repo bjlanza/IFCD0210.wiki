@@ -27,6 +27,7 @@ https://www.lanuevacronica.com/castro-el-sector-tic-necesitara-mas-espacio-y-mas
 https://www.businessinsider.es/trabajadores-ciberseguridad-espana-niegan-brecha-talento-840301  
 https://blog.infoempleo.com/a/job-hopping-saltar-empleo/   
 https://blogs.elconfidencial.com/tecnologia/tribuna/2021-04-13/programador-software-consultoria-producto-universidad_3030868/   
+https://www.elconfidencial.com/juridico/2021-05-24/puede-la-empresa-revisar-las-redes-sociales-de-un-candidato-antes-de-contratarlo_3093372/  
 
 ### Salarios
 https://keepcoding.io/blog/cuanto-gana-un-desarrollador-en-espana/  
