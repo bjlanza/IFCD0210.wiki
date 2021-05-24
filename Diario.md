@@ -31,6 +31,13 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/05/24  
+## V.U.C.A    
+https://empresas.infoempleo.com/hrtrends/entorno-vuca  
+
+##
+ Agildad
+
 # 2021/05/21  
 https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
 https://desarrollodea-hz88073.slack.com/join/shared_invite/zt-qrkn9a81-TN0TeCX3m1BKdtSZn53Ezg#/shared-invite/email  
