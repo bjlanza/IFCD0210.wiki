@@ -30,8 +30,12 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+# 2021/05/26  
+https://es.wikipedia.org/wiki/Pruebas_de_software  
+https://programacionymas.com/blog/tipos-de-testing-en-desarrollo-de-software   
+https://marceloandrader.github.io/blog/2021/04/01/parte-2-tipos-de-pruebas-de-software/  
 
-# 2021/05/24  
+# 2021/05/25  
 Orientación a objetos  
 
 [Método Científico - Charles Chaplin - Tiempos Modernos  - YouTube](https://www.youtube.com/watch?v=8MImi9kWDL8)
