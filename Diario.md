@@ -1,35 +1,11 @@
 # TOC - Tabla de Contenidos
-- [2021/04/19](#2021-04-19)
-  * [CSS 04/19](#css-04-19)
-- [2021/04/16](#2021-04-16)
-  * [Trabajo 04/16](#trabajo-04-16)
-  * [Imgs 04/16](#imgs-04-16)
-- [2021/04/15](#2021-04-15)
-- [2021/04/14](#2021-04-14)
-- [2021/04/13](#2021-04-13)
-  * [Tablas HTML 04/13](#tablas-html-04-13)
-  * [Formularios](#formularios)
-  * [Repositorios Clase](#repositorios-clase)
-  * [Objetivos 04/12](#objetivos-04-12)
-  * [Cursos Becas](#cursos-becas)
-    + [Microsoft](#microsoft)
-    + [Santander](#santander)
-- [2021/04/09](#2021-04-09)
-  * [Reflexión 04/09](#reflexi-n-04-09)
-  * [Objetivos 04/09](#objetivos-04-09)
-  * [Aprender acerca de una etiqueta nueva](#aprender-acerca-de-una-etiqueta-nueva)
-  * [Tareas 04/08](#tareas-04-08)
-- [2021/04/08](#2021-04-08)
-  * [Objetivos 04/08](#objetivos-04-08)
-  * [Tareas 04/08](#tareas-04-08-1)
-  * [Cursos Web 04/08](#cursos-web-04-08)
-  * [Referencia HTML](#referencia-html)
-- [2021/04/07](#2021-04-07)
-  * [Objetivos 04/07](#objetivos-04-07)
-  * [Libro Temario](#libro-temario)
+
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+# 2021/05/27 
+https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
+
 # 2021/05/26  
 https://es.wikipedia.org/wiki/Pruebas_de_software  
 https://programacionymas.com/blog/tipos-de-testing-en-desarrollo-de-software   
