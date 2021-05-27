@@ -6,6 +6,10 @@
 # 2021/05/27 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
+## Try & Catch
+https://es.javascript.info/try-catch  
+https://www.w3schools.com/js/js_errors.asp  
+
 # 2021/05/26  
 https://es.wikipedia.org/wiki/Pruebas_de_software  
 https://programacionymas.com/blog/tipos-de-testing-en-desarrollo-de-software   
