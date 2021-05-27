@@ -5,7 +5,12 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/05/28  
+## Modelo Capas  
 https://tec755.wordpress.com/infografia/  
+
+## Lenguajes de Tipado Paton (Duck Typing)    
+https://ellibrodepython.com/duck-typing-python  
+https://es.wikipedia.org/wiki/Duck_typing#:~:text=En%20los%20lenguajes%20de%20programaci%C3%B3n,la%20implementaci%C3%B3n%20de%20una%20interfaz  
 
 # 2021/05/27 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
