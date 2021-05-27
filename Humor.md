@@ -6,10 +6,13 @@
 ## Herencia  
 <img src="https://img-9gag-fun.9cache.com/photo/a85L46V_460s.jpg" alt="Pato" width="400">  
 
-<img src="https://ih1.redbubble.net/image.78037594.5075/raf,750x1000,075,t,000000:44f0b734a5.jpg" alt="Herencia Multiple Mitológica" width="400">  
+<img src="https://ih1.redbubble.net/image.78037594.5075/raf,750x1000,075,t,000000:44f0b734a5.jpg" alt="Herencia Múltiple Mitológica" width="400">  
 
 <img src="https://live.staticflickr.com/8221/28338966926_ec855d8a80_b.jpg" alt="Herencia Múltiple Mitológica" width="400">  
 <img src="https://cronicasdekreisau.com/wp-content/uploads/Clasificaci%C3%B3n-dragon-vs-wyvern-2.jpg" alt="Herencia Dragones" width="400">  
+
+## Poliformismo - Sobrecarga  
+https://www.youtube.com/watch?v=dhsy6epaJGs
 
 ## Usabilidad  
 <img src="https://miro.medium.com/max/2400/1*LVRBFB0k34qH1-mkjMxN0g.jpeg" alt="Columbio" width="400">  
