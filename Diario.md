@@ -3,6 +3,10 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+
+# 2021/05/28  
+https://tec755.wordpress.com/infografia/  
+
 # 2021/05/27 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
