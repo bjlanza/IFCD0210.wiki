@@ -3,6 +3,14 @@
 <br>
 <img src="https://scontent.fmad8-1.fna.fbcdn.net/v/t1.6435-9/173087667_491493765212763_7569582637137888729_n.jpg?_nc_cat=103&ccb=1-3&_nc_sid=825194&_nc_ohc=65cU05S3Kc8AX8Z2Ymf&_nc_ht=scontent.fmad8-1.fna&oh=e8c94691917544d93801e4c9a981be24&oe=609DC212" alt="Blender" width="400">  
 
+## Herencia  
+<img src="https://img-9gag-fun.9cache.com/photo/a85L46V_460s.jpg" alt="Pato" width="400">  
+
+<img src="https://ih1.redbubble.net/image.78037594.5075/raf,750x1000,075,t,000000:44f0b734a5.jpg" alt="Herencia Multiple Mitológica" width="400">  
+
+<img src="https://live.staticflickr.com/8221/28338966926_ec855d8a80_b.jpg" alt="Herencia Múltiple Mitológica" width="400">  
+<img src="https://cronicasdekreisau.com/wp-content/uploads/Clasificaci%C3%B3n-dragon-vs-wyvern-2.jpg" alt="Herencia Dragones" width="400">  
+
 ## Usabilidad  
 <img src="https://miro.medium.com/max/2400/1*LVRBFB0k34qH1-mkjMxN0g.jpeg" alt="Columbio" width="400">  
 
