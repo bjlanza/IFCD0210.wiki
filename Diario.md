@@ -4,6 +4,12 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 # 2021/05/31  
+## TypeScript  
+https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/  
+https://www.typescriptlang.org/docs/handbook/intro.html  
+https://www.typescriptlang.org/es/play  
+
+## Clases y Herencia Javascript ES6  
 https://www.w3schools.com/js/js_class_intro.asp  
 https://fullstackseries.com/es6-clases-y-herencias/  
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes  
