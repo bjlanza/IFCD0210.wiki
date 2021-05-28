@@ -6,7 +6,9 @@
 # 2021/05/31  
 https://www.w3schools.com/js/js_class_intro.asp  
 https://fullstackseries.com/es6-clases-y-herencias/  
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes  
 https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Inheritance  
+
 
 # 2021/05/28  
 ## Modelo Capas  
