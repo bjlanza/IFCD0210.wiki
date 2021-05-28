@@ -9,6 +9,8 @@ https://fullstackseries.com/es6-clases-y-herencias/
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes  
 https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Inheritance  
 https://es.javascript.info/class  
+https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes/Public_class_fields  
+https://stackoverflow.com/a/52237988  
 
 
 # 2021/05/28  
