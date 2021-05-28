@@ -3,6 +3,10 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+# 2021/05/31  
+https://www.w3schools.com/js/js_class_intro.asp  
+https://fullstackseries.com/es6-clases-y-herencias/  
+https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Inheritance  
 
 # 2021/05/28  
 ## Modelo Capas  
