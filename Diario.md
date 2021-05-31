@@ -29,7 +29,7 @@ https://stackoverflow.com/a/52237988
 ## Modelo Capas  
 https://tec755.wordpress.com/infografia/  
 
-## Lenguajes de Tipado Paton (Duck Typing)    
+## Lenguajes de Tipado Pato (Duck Typing)    
 https://ellibrodepython.com/duck-typing-python  
 https://es.wikipedia.org/wiki/Duck_typing#:~:text=En%20los%20lenguajes%20de%20programaci%C3%B3n,la%20implementaci%C3%B3n%20de%20una%20interfaz  
 
