@@ -3,6 +3,12 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+
+# 2021/06/01    
+https://www.eventbrite.es/e/entradas-ai-tech-learning-curso-de-desarrollo-agil-5a-edicion-151778007105  
+[Playlist Microsoft - Curso JavaScript](https://www.youtube.com/playlist?list=PLlrxD0HtieHhW0NCG7M536uHGOtJ95Ut2  )
+
+
 # 2021/05/31  
 ## TypeScript  
 https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/  
