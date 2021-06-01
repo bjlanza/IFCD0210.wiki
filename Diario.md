@@ -4,6 +4,13 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/06/02  
+[Sanitizar y otras prácticas seguras](http://ru.iiec.unam.mx/111/1/practicas_seguras_prog_sist_web.html)  
+## Documentar / JS Docs
+https://jsdoc.app/about-getting-started.html    
+## Linters 
+https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/  
+
 # 2021/06/01    
 https://www.eventbrite.es/e/entradas-ai-tech-learning-curso-de-desarrollo-agil-5a-edicion-151778007105  
 [Playlist Microsoft - Curso JavaScript](https://www.youtube.com/playlist?list=PLlrxD0HtieHhW0NCG7M536uHGOtJ95Ut2  )
