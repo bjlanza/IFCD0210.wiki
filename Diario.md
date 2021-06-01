@@ -5,6 +5,10 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/06/02  
+```
+set PATH=C:\ProgramData\Applications\nodejs;%PATH%
+```
+
 [Sanitizar y otras prácticas seguras](http://ru.iiec.unam.mx/111/1/practicas_seguras_prog_sist_web.html)  
 ## Documentar / JS Docs
 https://jsdoc.app/about-getting-started.html    
