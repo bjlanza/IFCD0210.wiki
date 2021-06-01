@@ -5,6 +5,17 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/06/02  
+
+https://wesbos.com/destructuring-objects  
+https://wesbos.com/javascript  
+## Node JS - Express
+https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/
+https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs  
+https://bluuweb.github.io/node/   
+https://docs.microsoft.com/es-es/windows/dev-environment/javascript/nodejs-beginners-tutorial  
+https://docs.microsoft.com/es-es/learn/paths/build-javascript-applications-nodejs/  
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
+
 ```
 set PATH=C:\ProgramData\Applications\nodejs;%PATH%
 ```
