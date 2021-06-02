@@ -112,6 +112,7 @@ https://github.com/30-seconds/30-seconds-of-code
 https://github.com/TrainingByPackt/Professional-JavaScript  
 https://github.com/sudheerj/javascript-interview-questions  
 https://github.com/leonardomso/33-js-concepts  
+https://fullstackseries.com/  
 
 ### Ejercicios  
 https://github.com/getify/You-Dont-Know-JS  
