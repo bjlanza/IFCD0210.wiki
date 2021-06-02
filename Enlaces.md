@@ -241,12 +241,20 @@ https://programacion.net/articulo/patrones_de_diseno_xi_patrones_estructurales_f
 https://www.genbeta.com/desarrollo/rust-se-consolida-como-lenguaje-programacion-facebook-se-suma-a-su-fundacion-microsoft-lanza-rust-for-windows  
 https://www.genbeta.com/desarrollo/javascript-tiene-comunidad-casi-14-millones-programadores-mitad-todos-desarrolladores-mundo  
 
+# Ballerina  
+https://www.agiliacenter.com/ballerina-lenguaje-programacion/  
+https://www.chakray.com/es/ballerina-lenguaje-programacion-integracion-wso2/  
+https://digitalagerevival.com/la-bailarina-podria-convertirse-en-el-lenguaje-de-programacion-de-la-integracion/  
+
 # Markdown  
 [Markdown TOC](https://luciopaiva.com/markdown-toc/)  
 [Markdown Emojis](https://github.com/StylishThemes/GitHub-Dark/wiki/Emoji)  
 [Stack Abuse Markdown](https://stackabuse.com/markdown-by-example/)  
 [Markdown Guide.org](https://www.markdownguide.org/basic-syntax)  
 [Youtube to Markdown](http://embedyoutube.org/)  
+
+# Raku  
+https://raku.guide/es/  
 
 # Open CourseWare
 http://desarrolloweb.dlsi.ua.es/  
