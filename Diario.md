@@ -4,22 +4,35 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
-# 2021/06/02  
+# 2021/06/03  
 
 https://wesbos.com/destructuring-objects  
-https://wesbos.com/javascript  
+https://wesbos.com/javascript   
+
 ## Node JS - Express
 https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/
 https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs  
 https://bluuweb.github.io/node/   
+[Playlist Youtube - Curso Node](https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=1&ab_channel=Bluuweb%21)
 https://docs.microsoft.com/es-es/windows/dev-environment/javascript/nodejs-beginners-tutorial  
 https://docs.microsoft.com/es-es/learn/paths/build-javascript-applications-nodejs/  
-https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es 
+Otros  
+https://julie.io/writing/javascript-node-modules/   
+ 
+## Package Json
+https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
 
+## Poliformismos
+https://zellwk.com/blog/polymorphism-javascript/
+
+# 2021/06/02 
+https://www.freecodecamp.org/news/clean-coding-for-beginners/  
+https://jj.github.io/curso-tdd/ - Curso Agile    
 ```
 set PATH=C:\ProgramData\Applications\nodejs;%PATH%
 ```
-
+  
 [Sanitizar y otras prácticas seguras](http://ru.iiec.unam.mx/111/1/practicas_seguras_prog_sist_web.html)  
 ## Documentar / JS Docs
 https://jsdoc.app/about-getting-started.html    
@@ -34,8 +47,10 @@ https://www.eventbrite.es/e/entradas-ai-tech-learning-curso-de-desarrollo-agil-5
 # 2021/05/31  
 ## TypeScript  
 https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/  
+https://docs.microsoft.com/es-es/learn/paths/build-javascript-applications-typescript/  
 https://www.typescriptlang.org/docs/handbook/intro.html  
 https://www.typescriptlang.org/es/play  
+https://github.com/MicrosoftDocs/mslearn-typescript/tree/main/code  
 
 ## Clases y Herencia Javascript ES6  
 https://www.w3schools.com/js/js_class_intro.asp  
