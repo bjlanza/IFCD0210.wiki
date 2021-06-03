@@ -89,15 +89,17 @@ https://github.com/pugjs/pug
 https://dojo.io/  
 https://protype.js.org/  
 https://d3js.org/  
-http://velocityjs.org/ 
+http://velocityjs.org/  
+https://nativescript.org/  
 [ViteJS](https://vitejs.dev/) 
-https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme
+https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme  
 
 ## Guías de Estilo
 https://github.com/airbnb/javascript  
 https://github.com/paolocarrasco/javascript-style-guide  
 https://google.github.io/styleguide/jsguide.html  
 https://www.w3schools.com/js/js_conventions.asp  
+https://github.com/standard/standard/blob/master/docs/README-esla.md  
 
 ## Eventos  
 https://developer.mozilla.org/es/docs/Web/Events  
@@ -113,6 +115,8 @@ https://github.com/TrainingByPackt/Professional-JavaScript
 https://github.com/sudheerj/javascript-interview-questions  
 https://github.com/leonardomso/33-js-concepts  
 https://fullstackseries.com/  
+https://www.youtube.com/playlist?list=PLlrxD0HtieHhW0NCG7M536uHGOtJ95Ut2  
+https://www.educba.com/overriding-in-javascript/  
 
 ### Ejercicios  
 https://github.com/getify/You-Dont-Know-JS  
@@ -154,11 +158,13 @@ https://web.dev/measure/
 ## Accessible Rich Internet Applications (ARIA) 
 https://www.w3.org/TR/html-aria/  
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-label_attribute  
+
 ## Contraste  
 https://contrast-ratio.com/  
 https://www.joedolson.com/tools/color-contrast.php  
 https://www.w3.org/WAI/standards-guidelines/wcag/   
 https://colorable.jxnblk.com/001366/5eff00  
+
 ## Checklists  
 http://webaccessibilitychecklist.com/  
 
