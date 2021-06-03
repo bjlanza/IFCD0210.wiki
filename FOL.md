@@ -4,7 +4,16 @@
 https://talento.ildefe.es/ofertas-de-trabajo/  
 https://www.leonoticias.com/leon/softwareone-creara-leon-hub-desarrollo-aplicaciones-europa-busca-trabajadores-20210422134711-nt.html  
 
+
+# Linkedin  
+https://www.linkedin.com/sales/ssi  
+
+# Certificados de Profesionalidad  
+https://www.sepe.es/HomeSepe/que-es-el-sepe/comunicacion-institucional/publicaciones/publicaciones-oficiales/listado-pub-formacion/repertorio-certificados-profesionalidad.html  
+https://www.educa.jcyl.es/adultos/es/acreditacion-competencias-profesionales/convocatorias-procedimiento-acreditacion-competencias-profe/procedimiento-acreditacion-competencias-profesionales-2021  
+
 # Cursos
+
 ## 21/04/25 - Cursos
 https://capacitateparaelempleo.org/
 
@@ -28,6 +37,8 @@ https://www.businessinsider.es/trabajadores-ciberseguridad-espana-niegan-brecha-
 https://blog.infoempleo.com/a/job-hopping-saltar-empleo/   
 https://blogs.elconfidencial.com/tecnologia/tribuna/2021-04-13/programador-software-consultoria-producto-universidad_3030868/   
 https://www.elconfidencial.com/juridico/2021-05-24/puede-la-empresa-revisar-las-redes-sociales-de-un-candidato-antes-de-contratarlo_3093372/  
+https://blogs.elconfidencial.com/tecnologia/tribuna/2021-04-29/software-programacion-ingenieros_3055363/  
+https://blogs.elconfidencial.com/tecnologia/tribuna/2021-06-02/talento-informatica-startups-silicon-valley-google_3112087/  
 
 ### Salarios
 https://keepcoding.io/blog/cuanto-gana-un-desarrollador-en-espana/  
