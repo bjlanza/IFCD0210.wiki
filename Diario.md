@@ -10,13 +10,13 @@ https://wesbos.com/destructuring-objects
 https://wesbos.com/javascript   
 
 ## Node JS - Express
-https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/
+https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
 https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs  
 https://bluuweb.github.io/node/   
-[Playlist Youtube - Curso Node](https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=1&ab_channel=Bluuweb%21)
+[Playlist Youtube - Curso Node](https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=1&ab_channel=Bluuweb%21)  
 https://docs.microsoft.com/es-es/windows/dev-environment/javascript/nodejs-beginners-tutorial  
 https://docs.microsoft.com/es-es/learn/paths/build-javascript-applications-nodejs/  
-https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es 
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
 Otros  
 https://julie.io/writing/javascript-node-modules/   
  
