@@ -4,6 +4,15 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/06/09  
+https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application  
+https://www.digitalocean.com/community/tutorials/nodejs-express-template-engines  
+https://www.digitalocean.com/community/tutorials/nodejs-express-routing  
+https://www.digitalocean.com/community/tutorials/nodejs-express-basics  
+https://www.digitalocean.com/community/tutorials/nodejs-res-object-in-expressjs  
+https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs  
+https://www.digitalocean.com/community/tutorials/nodejs-getting-started-morgan    
+
 # 2021/06/03  
 
 https://wesbos.com/destructuring-objects  
