@@ -16,6 +16,8 @@ https://www.educa.jcyl.es/adultos/es/acreditacion-competencias-profesionales/con
 
 # Cursos
 
+## 21/6/10
+https://www.udacity.com/scholarships/aws-machine-learning-scholarship-program  
 ## 21/04/25 - Cursos
 https://capacitateparaelempleo.org/
 
