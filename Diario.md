@@ -4,6 +4,10 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) 
 
+# 2021/06/16 
+https://codemanship.wordpress.com/2021/03/03/forget-solid-say-hello-to-shoc-principles-for-modular-design/  
+https://www.gb-advisors.com/es/aplicaciones-de-12-factores/  
+
 # 2021/06/14 
 https://gestionbasesdatos.readthedocs.io/es/latest/index.html  
  
