@@ -7,6 +7,7 @@
 # 2021/06/16 
 https://codemanship.wordpress.com/2021/03/03/forget-solid-say-hello-to-shoc-principles-for-modular-design/  
 https://www.gb-advisors.com/es/aplicaciones-de-12-factores/  
+https://exercism.io/my/solutions/446c6b552098411caf219a2bb50e297c  
 
 # 2021/06/14 
 https://gestionbasesdatos.readthedocs.io/es/latest/index.html  
