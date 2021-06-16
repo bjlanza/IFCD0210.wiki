@@ -15,8 +15,9 @@ https://www.sepe.es/HomeSepe/que-es-el-sepe/comunicacion-institucional/publicaci
 https://www.educa.jcyl.es/adultos/es/acreditacion-competencias-profesionales/convocatorias-procedimiento-acreditacion-competencias-profe/procedimiento-acreditacion-competencias-profesionales-2021  
 
 # Cursos
-
-## 21/6/10
+## 21/06/15
+https://pmc.pue.es/pue/ms-fundamentals  
+## 21/06/10
 https://www.udacity.com/scholarships/aws-machine-learning-scholarship-program  
 ## 21/04/25 - Cursos
 https://capacitateparaelempleo.org/
