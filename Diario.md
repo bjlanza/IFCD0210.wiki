@@ -4,6 +4,9 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) 
 
+# 2021/06/17 
+https://sourceforge.net/projects/miniserver/files/Uniform%20Server%20ZeroXIV/14_0_3_ZeroXIV/  
+
 # 2021/06/16 
 https://codemanship.wordpress.com/2021/03/03/forget-solid-say-hello-to-shoc-principles-for-modular-design/  
 https://www.gb-advisors.com/es/aplicaciones-de-12-factores/  
