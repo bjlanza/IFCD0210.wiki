@@ -30,6 +30,8 @@ https://www.youtube.com/watch?v=Wvtd0RBR3ms   - Curso Ecommerce
 [Building Modern Python Apps](https://www.coursera.org/learn/building-modern-python-applications-on-aws) - Curso Gratis hasta 30/4  
 Becas Udacity - 15.000 Plazas Primer modulo [Aplicar - Becas](https://www.udacity.com/scholarships/suse-cloud-native-foundations-scholarship)    
 
+# Empleo  
+https://www.syva.es/oferta-de-trabajo/buscamos-administrativo-a-para-nuestro-departamento-de-compras/  
 
 ## 21/04/21 - Cursos
 https://www.coursera.org/promo/coursera-birthday-2021  
