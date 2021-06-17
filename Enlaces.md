@@ -177,6 +177,9 @@ https://brailleinstitute.org/freefont
 https://www.prestashop.com/es  
 https://magento.com/es  
 https://www.shopify.es/  
+## Tunel de Ventas  
+https://es.wikipedia.org/wiki/Archivo:Embudo_de_ventas_online.jpg  
+https://www.genwords.com/blog/que-es-un-embudo-de-ventas-como-influye-estrategia-inbound  
 
 # Imágenes
 [Especificación Webp de Google](https://developers.google.com/speed/webp)  
