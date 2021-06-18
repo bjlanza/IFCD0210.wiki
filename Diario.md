@@ -10,6 +10,7 @@ http://downloads.alphasoftware.com/a5v12Download/northwindmysql.zip
 ## Consultas  
 Escriba una consulta para obtener el nombre del producto y la cantidad/unidad.  
 Escriba una consulta para obtener la lista actual de productos (ID y nombre del producto)  
+Escriba una consulta para obtener la lista de productos más caros y menos costosos (nombre y precio unitario).  
 
 # 2021/06/17 
 https://sourceforge.net/projects/miniserver/files/Uniform%20Server%20ZeroXIV/14_0_3_ZeroXIV/  
