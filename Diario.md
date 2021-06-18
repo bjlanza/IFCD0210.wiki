@@ -9,6 +9,7 @@ http://downloads.alphasoftware.com/a5v12Download/northwindmysql.zip
 [Bajar Heidi](https://www.heidisql.com/download.php?download=portable-64)  
 ## Consultas  
 Escriba una consulta para obtener el nombre del producto y la cantidad/unidad.  
+Escriba una consulta para obtener la lista actual de productos (ID y nombre del producto)  
 
 # 2021/06/17 
 https://sourceforge.net/projects/miniserver/files/Uniform%20Server%20ZeroXIV/14_0_3_ZeroXIV/  
