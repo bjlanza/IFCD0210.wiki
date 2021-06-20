@@ -26,11 +26,14 @@ https://capacitateparaelempleo.org/
 
 
 
-Cursos Gratis  
+## Cursos Gratis  
 
 https://www.youtube.com/watch?v=Wvtd0RBR3ms   - Curso Ecommerce
 [Building Modern Python Apps](https://www.coursera.org/learn/building-modern-python-applications-on-aws) - Curso Gratis hasta 30/4  
 Becas Udacity - 15.000 Plazas Primer modulo [Aplicar - Becas](https://www.udacity.com/scholarships/suse-cloud-native-foundations-scholarship)    
+
+# Idiomas  
+https://www.capman.es/promo/4skillsstudy-ULE  
 
 # Empleo  
 https://www.syva.es/oferta-de-trabajo/buscamos-administrativo-a-para-nuestro-departamento-de-compras/  
