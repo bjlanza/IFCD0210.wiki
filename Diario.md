@@ -6,7 +6,7 @@
 
 # 2021/06/21  
 ## MySQL  
-[Ejemplo Base de Datos HR](https://paiza.io/projects/0TBtM7gnk2k-6DbWG9Yoiw)
+[Ejemplo Base de Datos HR](https://paiza.io/projects/0TBtM7gnk2k-6DbWG9Yoiw)  
 https://w3resource.com/mysql-exercises/  
 https://www.w3resource.com/mysql-exercises/create-table-exercises/  
 
