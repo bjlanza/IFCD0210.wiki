@@ -4,6 +4,26 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/06/22  
+https://www.dbvis.com/download/  
+https://sites.google.com/view/fbddocs/inicio?authuser=0  
+https://bbdd.dlsi.ua.es/FBDweb/SQLf/dar.php?sesion=T02&ver=Ver  
+https://sites.google.com/view/fbddocs/materiales?authuser=0  
+https://sites.google.com/view/fbddocs/sesiones?authuser=0  
+
+[Buen Esquema Mental](https://cmapspublic.ihmc.us/rid=1J6BMMPY7-1T7BWTP-1NYP/FBD.MR.cmap)    
+[Volcado de Base de Datos Tienda](https://drive.google.com/file/d/1T5_UWY1ZfHf3FEy2Z8OImVxsokZKphS8/view)    
+[Volcado de Base de Datos Ejemplo](https://drive.google.com/file/d/138EEE9XhPK_4-w8ImSDn6JHhKjTecLsu/view)  
+
+[Chuleta SQL](http://di002.edv.uniovi.es/~fcano/bdatos/practicas/chuleta.txt)  
+[TEST SQL](http://www.creartest.com/hacertests-75962-examen_sql_1.php)
+
+## Apuntes Varios SQL  
+[Listado General ](https://practity.com/es/22-2/)   
+[Fundamentos de las bases de datos (2011) - Universidad de Alicante](https://ocw.ua.es/es/ingenieria-y-arquitectura/fundamentos-de-las-bases-de-datos-2011.html)  
+
+[Base de Datos UniOvi](http://di002.edv.uniovi.es/~fcano/bdatos/practicas.html)
+
 # 2021/06/21  
 ## MySQL  
 [Ejemplo Base de Datos HR](https://paiza.io/projects/0TBtM7gnk2k-6DbWG9Yoiw)  
