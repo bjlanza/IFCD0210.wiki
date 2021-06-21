@@ -5,7 +5,9 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
 # 2021/06/22  
-https://www.dbvis.com/download/  
+https://codeforgeek.com/best-visual-studio-code-extensions-web-development/  
+https://www.dbvis.com/download/   
+https://www.sqlshack.com/visual-studio-code-for-mysql-and-mariadb-development/  
 https://sites.google.com/view/fbddocs/inicio?authuser=0  
 https://bbdd.dlsi.ua.es/FBDweb/SQLf/dar.php?sesion=T02&ver=Ver  
 https://sites.google.com/view/fbddocs/materiales?authuser=0  
