@@ -4,6 +4,9 @@
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
 
+# 2021/06/23
+https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.1.32/  
+
 # 2021/06/22  
 https://codeforgeek.com/best-visual-studio-code-extensions-web-development/  
 https://www.dbvis.com/download/   
