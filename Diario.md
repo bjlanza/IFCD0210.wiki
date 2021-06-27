@@ -3,6 +3,10 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+https://es.wikipedia.org/wiki/Esquema_en_estrella  
+https://docs.microsoft.com/es-es/power-bi/guidance/star-schema  
+https://cognitiveclass.ai/  
+https://www.cloudchampion.es/c/microsoft-azure-para-isv-y-start-ups  
 
 #2021/06/28  
 https://javascriptweekly.com/issues/544  
