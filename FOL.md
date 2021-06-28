@@ -1,3 +1,43 @@
+# Certificado Convalidaciones  
+## Unidades Competencia Certificado
+RELACIÓN DE UNIDADES DE COMPETENCIA QUE CONFIGURAN EL CERTIFICADO DE PROFESIONALIDAD  
+* UC0491_3: Desarrollar elementos software en el entorno cliente.  
+* UC0492_3: Desarrollar elementos software en el entorno servidor.  
+* UC0493_3: Implementar, verificar y documentar aplicaciones web en entornos internet, intranet y extranet.   
+
+
+[BOE CFGS - DAW](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-17329)  
+https://www.educa.jccm.es/es/fpclm/ciclos-formativos-1/tecnico-superior-desarrollo-aplicaciones-web   
+
+## Unidades Competencia Técnico Superior en desarrollo de aplicaciones Web   
+
+### Competencias:
+
+Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+
+### Cualificaciones profesionales completas:
+
+Desarrollo de aplicaciones con tecnologías Web IFC154_3 (Real Decreto 1087/2005, de 16 de septiembre), que comprende las siguientes unidades de competencia:
+
+* UC0491_3 Desarrollar elementos software en el entorno cliente.  
+* UC0492_3 Desarrollar elementos software en el entorno servidor.  
+* UC0493_3 Implementar, verificar y documentar aplicaciones web en entornos internet, intranet y extranet.  
+
+### Cualificaciones profesionales incompletas:  
+
+a) Programación en lenguajes estructurados de aplicaciones de gestión IFC155_3 (Real Decreto 1087/2005, de 16 de septiembre).   
+* UC0223_3 Configurar y explotar sistemas informáticos.  
+* UC0226_3 Programar bases de datos relacionales.  
+<br>
+b) Programación con lenguajes orientados a objetos y bases de datos relacionales IFC 080_3 (Real Decreto. 295/2004, de 20 de febrero).  
+* UC0223_3 Configurar y explotar sistemas informáticos.   
+* UC0226_3 Programar bases de datos relacionales.   
+
+### Probables Convalidaciones:   
+0612. Desarrollo web en entorno cliente  140h  
+0613. Desarrollo web en entorno servidor  180h  
+0614. Despliegue de aplicaciones web  94h  
+
 # Empleo 
 ## León
 
