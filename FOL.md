@@ -34,9 +34,9 @@ b) Programación con lenguajes orientados a objetos y bases de datos relacionale
 * UC0226_3 Programar bases de datos relacionales.   
 
 ### Probables Convalidaciones:   
-0612. Desarrollo web en entorno cliente  140h  
-0613. Desarrollo web en entorno servidor  180h  
-0614. Despliegue de aplicaciones web  94h  
+0612. Desarrollo web en entorno cliente  140h   
+0613. Desarrollo web en entorno servidor  180h   
+0614. Despliegue de aplicaciones web  94h   
 
 # Empleo 
 ## León
