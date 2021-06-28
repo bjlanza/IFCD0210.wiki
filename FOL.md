@@ -7,6 +7,12 @@ https://www.leonoticias.com/leon/softwareone-creara-leon-hub-desarrollo-aplicaci
 ## ECYL  
 https://servicios3.jcyl.es/enbo/siau/webapp/boletinEmpleoCyL/portada  
 
+# Formación Profesional  
+## DAW - Ponferrada 
+https://www.educa.jcyl.es/adultos/es/oferta-educativa/inscribirme/ciclos-formacion-profesional-on-line  
+http://cifpponferrada.centros.educa.jcyl.es/sitio/  
+https://www2.uned.es/ca-gijon/web/estudios/cofpyd/preinscripcion.html  
+
 # Linkedin  
 https://www.linkedin.com/sales/ssi  
 
