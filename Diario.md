@@ -3,12 +3,16 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+#2021/06/28  
+https://www.w3schools.com/nodejs/nodejs_mysql.asp
+
+#2021/06/27  
 https://es.wikipedia.org/wiki/Esquema_en_estrella  
 https://docs.microsoft.com/es-es/power-bi/guidance/star-schema  
 https://cognitiveclass.ai/  
 https://www.cloudchampion.es/c/microsoft-azure-para-isv-y-start-ups  
 
-#2021/06/28  
+
 https://javascriptweekly.com/issues/544  
 # 2021/06/23
 https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.1.32/xampp-portable-windows-x64-7.1.32-2-VC14.zip/download
