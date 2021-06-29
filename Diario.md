@@ -2,7 +2,17 @@
 
 
 ## Visual Studio Code Liveshare  
-[LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)  
+[LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)   
+#2021/06/29  
+## API REST NODE EXPRESS MYSQL  
+[Ejemplo Básico Express Mysql](https://codeforgeek.com/nodejs-mysql-tutorial/)  
+
+https://www.c-sharpcorner.com/article/build-restful-apis-with-node-js-express-mysql/  
+https://geshan.com.np/blog/2020/11/nodejs-mysql-tutorial/  
+https://bezkoder.com/node-js-rest-api-express-mysql/   
+https://blog.logrocket.com/node-js-express-js-mysql-rest-api-example/  
+https://code.tutsplus.com/es/tutorials/code-your-first-api-with-nodejs-and-express-connect-a-database--cms-31699  
+
 #2021/06/28  
 https://www.w3schools.com/nodejs/nodejs_mysql.asp
 
