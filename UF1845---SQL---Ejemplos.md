@@ -112,3 +112,31 @@ setTimeout(() => {
     });
 },5000);
 ```
+## Añadir Funcion Procedimiento  
+### Ejecutar en MySQL
+``` sql
+DELIMITER $$
+ 
+CREATE PROCEDURE `getAllTodo`()
+BEGIN
+    SELECT * FROM usuario LIMIT 5;
+
+END$$
+```
+ 
+DELIMITER ;  
+``` Funcion callSP
+function callSP(spName) {
+    let spQuery = 'CALL ??';
+    let query = mysql.format(spQuery,[spName]);
+    // CALL `getAllTodo`
+    pool.query(query,(err, result) => {
+        if(err) {
+            console.error(err);
+            return;
+        }
+        // rows from SP
+        console.log(result);
+    });
+}
+```
