@@ -1,4 +1,5 @@
-
+## Ofertas Laborales  
+<img src="https://i.redd.it/i0cj827xt7871.png" alt="Pato" width="400">  
 
 ## Herencia  
 <img src="https://img-9gag-fun.9cache.com/photo/a85L46V_460s.jpg" alt="Pato" width="400">  
