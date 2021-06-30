@@ -35,7 +35,12 @@ con.end(function(err) {
 });
 ```
 
-## API REST básica NodeJS, Express y MySQL
+## API REST básica NodeJS, Express y MySQL  
+
+Ejemplos de https://codeforgeek.com/nodejs-mysql-tutorial/  
+
+***
+
 ``` javascript
 // Inicializar el proyecto y Crear el fichero package.json
 // npm init --y
