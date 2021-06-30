@@ -122,10 +122,11 @@ BEGIN
     SELECT * FROM usuario LIMIT 5;
 
 END$$
+DELIMITER ;
 ```
  
-DELIMITER ;  
-``` Funcion callSP
+### Funcion callSP   
+``` javascript
 function callSP(spName) {
     let spQuery = 'CALL ??';
     let query = mysql.format(spQuery,[spName]);
