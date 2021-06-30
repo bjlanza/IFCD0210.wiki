@@ -141,3 +141,14 @@ function callSP(spName) {
     });
 }
 ```
+### Probar a añadir otro procedimiento almacenado  
+
+Multitud de consultas en las soluciones  https://sites.google.com/view/fbddocs/sesiones  
+
+T05.003- Número de pedido e identificador, apellidos y nombre del usuario que realiza el pedido, nombre de la localidad y nombre de la provincia del usuario (usando join).  
+``` sql
+select numpedido,usuario,apellidos,u.nombre nomusu,l.pueblo,p.nombre 
+from pedido join usuario u on (usuario=email) 
+join localidad l on (l.codm=u.pueblo and l.provincia=u.provincia)
+join provincia p on (l.provincia=codp);
+```
