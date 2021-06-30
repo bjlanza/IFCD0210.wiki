@@ -1,3 +1,4 @@
+## Conexión básica a MySQL con NodeJS  
 ``` javascript
 //Comandos NPM
 // npm init - Crea el fichero package.json
@@ -31,5 +32,43 @@ con.end(function(err) {
     return console.log('error:' + err.message);
   }
   console.log('Close the database connection.');
+});
+```
+
+## API REST básica NodeJS, Express y MySQL
+``` javascript
+// Inicializar el proyecto y Crear el fichero package.json
+// npm init --y
+// Instalar modulos necesarios
+// npm install express mysql body-parser --save
+
+const express = require("express");
+const app = express();
+const mysql = require('mysql');
+
+const pool = mysql.createPool({
+    connectionLimit: 10,
+    host: "localhost",
+    user: "focyl",
+    password: "focyl",
+    database: "tiendaonline"
+});
+
+let sql = 'SELECT * FROM usuario LIMIT 5';
+
+app.get("/",(req,res) => {
+    pool.getConnection((err, connection) => {
+        if(err) throw err;
+        console.log('connected as id ' + connection.threadId);
+        connection.query(sql, (err, rows) => {
+            connection.release(); // return the connection to pool
+            if(err) throw err;
+            console.log('The data from users table are: \n', rows);
+        });
+    });
+});
+
+app.listen(3000, () => {
+    console.log('Server is running at port 3000');
 });
 ```
