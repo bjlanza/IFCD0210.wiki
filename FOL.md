@@ -29,9 +29,9 @@ a) Programación en lenguajes estructurados de aplicaciones de gestión IFC155_3
 * UC0223_3 Configurar y explotar sistemas informáticos.  
 * UC0226_3 Programar bases de datos relacionales.  
 <br>
-b) Programación con lenguajes orientados a objetos y bases de datos relacionales IFC 080_3 (Real Decreto. 295/2004, de 20 de febrero).  
-* UC0223_3 Configurar y explotar sistemas informáticos.   
-* UC0226_3 Programar bases de datos relacionales.   
+b) Programación con lenguajes orientados a objetos y bases de datos relacionales IFC 080_3 (Real Decreto. 295/2004, de 20 de febrero).   
+UC0223_3 Configurar y explotar sistemas informáticos.   
+UC0226_3 Programar bases de datos relacionales.   
 
 ### Convalidaciones:   
 0612. Desarrollo web en entorno cliente  140h   
@@ -40,6 +40,11 @@ b) Programación con lenguajes orientados a objetos y bases de datos relacionale
 0615. Diseño de Interfaces Web.
 
 https://www.boe.es/boe/dias/2010/06/12/pdfs/BOE-A-2010-9269.pdf - Pag-65
+
+## Conocer en que certificado esta una Cualificación Profesional  
+Buscar el código de la competencia en Cualificados, ver certificados, ver concretamente el Módulo  
+Ejemplo  
+https://www.cualifica2.es/unidad-de-competencia/1120/UC0491_3-Desarrollar-elementos-software-en-el-entorno-cliente  
 
 # Empleo 
 ## León
