@@ -296,7 +296,7 @@ app.listen(port, () => {
 </html>
 ```
 # APP.JS v2
-```
+``` javascript
 // Inicializar el proyecto y Crear el fichero package.json
 // npm init --y
 // Instalar modulos necesarios
@@ -364,7 +364,7 @@ app.listen(port, () => {
     console.log(`El Servidor se está ejecutando en el puerto ${port}`);
 });
 ```
-db.js
+## db.js
 ``` javascript
 const mysql = require('mysql');
 var path = require("path");
