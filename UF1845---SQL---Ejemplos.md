@@ -443,19 +443,20 @@ app.use(express.urlencoded({
 // Rutas Web
 app.use('/', require('./router/articulos'));
 
-let sql = 'SELECT * FROM usuario LIMIT 5';
-
-app.get("/",(req,res) => {
-    pool.getConnection((err, connection) => {
-        if(err) throw err;
-        console.log('connected as id ' + connection.threadId);
-        connection.query(sql, (err, rows) => {
-            connection.release(); // return the connection to pool
-            if(err) throw err;
-            console.log('The data from users table are: \n', rows);
-        });
+app.get('/', function(req, res, next) {
+    res.json({
+      data: [
+        {
+          cita: 'El éxito es ir de fracaso en fracaso sin perder el entusiasmo',
+          autor: 'Winston Churchill'
+        }
+      ],
+      meta: {
+        page: 1,
+        curso: 'Curso Web Focyl'
+      }
     });
-});
+  });
 
 app.use((req, res, next) => {
     res.status(404).render("404", {
@@ -479,6 +480,19 @@ var path = require("path");
 const pool = require(path.join(__dirname,'../db.js'));
 
 //Artículos
+
+router.get("/articulos/",(req,res) => {
+    pool.getConnection((err, connection) => {
+        if(err) throw err;
+        console.log('connected as id ' + connection.threadId);
+        connection.query(sqlAllArticulo, (err, rows) => {
+            connection.release(); // return the connection to pool
+            if(err) throw err;
+            res.send(rows);  
+        });
+    });
+});
+
 router.get("/articulos/:id",(req,res) => {
     pool.getConnection((err, connection) => {
         if(err) throw err;
