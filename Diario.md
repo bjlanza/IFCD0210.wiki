@@ -12,6 +12,16 @@ Si existen problemas para descargar librerias probar con
 npm config set registry https://registry.npmjs.org/
 
 ```
+
+# #2021/07/05   
+https://wmarmend.blogspot.com/2020/04/crear-una-base-de-datos-con-heidisql.html  
+
+## SOAP VS REST  
+https://www.hallme.com/blog/differences-between-soap-and-rest/  
+https://developers.sw.com.mx/knowledge-base/soap-o-rest/  
+https://www.bbvaitspain.com/los-servicios-rest-superan-a-los-servicios-soap/  
+https://www.chakray.com/es/que-diferencias-hay-entre-rest-y-soap/  
+
 #2021/06/29  
 ## API REST NODE EXPRESS MYSQL  
 [Ejemplo Básico Express Mysql](https://codeforgeek.com/nodejs-mysql-tutorial/)  
