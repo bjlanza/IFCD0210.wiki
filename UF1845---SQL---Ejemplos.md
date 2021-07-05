@@ -487,5 +487,19 @@ router.get("/articulos/:id",(req,res) => {
         })  
     });
 }); 
+
+router.delete("/articulos/:id",(req,res) => {
+    pool.getConnection((err, connection) => {
+        if(err) throw err;
+        console.log('connected as id ' + connection.threadId);
+        connection.query('DELETE FROM articulo WHERE cod = ?',[req.params.id],(err,rows,fields)=>{  
+            if(!err)   
+            res.send("Registro borrado satisfactoriamente");  
+            else  
+                console.log(err);                
+        })  
+    });
+});
+ 
 module.exports = router;
 ```
