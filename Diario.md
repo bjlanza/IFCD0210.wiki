@@ -16,6 +16,9 @@ npm config set registry https://registry.npmjs.org/
 # #2021/07/05   
 https://wmarmend.blogspot.com/2020/04/crear-una-base-de-datos-con-heidisql.html  
 
+## TEST API REST  
+https://github.com/public-apis/public-apis#animals  
+
 ## SOAP VS REST  
 https://www.hallme.com/blog/differences-between-soap-and-rest/  
 https://developers.sw.com.mx/knowledge-base/soap-o-rest/  
