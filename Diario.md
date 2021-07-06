@@ -25,6 +25,11 @@ https://developers.sw.com.mx/knowledge-base/soap-o-rest/
 https://www.bbvaitspain.com/los-servicios-rest-superan-a-los-servicios-soap/  
 https://www.chakray.com/es/que-diferencias-hay-entre-rest-y-soap/  
 
+## Comparar Extensiones
+https://npmcompare.com/compare/mysql,mysql2 
+https://www.npmjs.com/package/mysql2  
+https://github.com/mysqljs/mysql
+
 #2021/06/29  
 ## API REST NODE EXPRESS MYSQL  
 [Ejemplo Básico Express Mysql](https://codeforgeek.com/nodejs-mysql-tutorial/)  
