@@ -12,9 +12,18 @@ Si existen problemas para descargar librerias probar con
 npm config set registry https://registry.npmjs.org/
 
 ```
+# 2021/07/07   
+## Git y GitHub  
+Descargar e Instalar Git  
+https://git-scm.com/download/win  
+
+Descargar e Instalar Github Desktop  
+https://desktop.github.com/  
+
+## Kubernetes
 https://www.digitalocean.com/community/books/from-containers-to-kubernetes-with-node-js-ebook/  
 
-# #2021/07/05   
+# 2021/07/05   
 https://wmarmend.blogspot.com/2020/04/crear-una-base-de-datos-con-heidisql.html  
 
 ## TEST API REST  
