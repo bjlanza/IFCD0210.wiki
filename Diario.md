@@ -17,6 +17,7 @@ npm config set registry https://registry.npmjs.org/
 
 # 2021/07/08  
 https://github.com/bjlanza/NodeJS_MySQL_API_Rest   
+https://es.wikipedia.org/wiki/Anexo:C%C3%B3digos_de_estado_HTTP  
 
 
 # 2021/07/07   
