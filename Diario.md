@@ -3,6 +3,8 @@
 
 ## Visual Studio Code Liveshare  
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)   
+
+
 #2021/06/30   
 https://www.digitalocean.com/community/books/from-containers-to-kubernetes-with-node-js-ebook/  
 
@@ -12,6 +14,11 @@ Si existen problemas para descargar librerias probar con
 npm config set registry https://registry.npmjs.org/
 
 ```
+
+# 2021/07/08  
+https://github.com/bjlanza/NodeJS_MySQL_API_Rest   
+
+
 # 2021/07/07   
 ## Git y GitHub  
 Descargar e Instalar Git  
