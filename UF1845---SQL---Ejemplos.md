@@ -523,3 +523,21 @@ router.delete("/articulos/:id",(req,res) => {
  
 module.exports = router;
 ```
+Procedimientos
+```
+BEGIN
+    SELECT * FROM articulo;
+END
+
+
+CREATE DEFINER=`root`@`localhost` PROCEDURE `getTop5Usuarios`()
+LANGUAGE SQL
+NOT DETERMINISTIC
+CONTAINS SQL
+SQL SECURITY DEFINER
+COMMENT ''
+BEGIN
+    SELECT * FROM usuario LIMIT 5;
+END
+
+```
