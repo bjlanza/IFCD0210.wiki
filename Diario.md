@@ -11,10 +11,16 @@ Si existen problemas para descargar librerias probar con
 npm config set registry https://registry.npmjs.org/
 
 ```
-# 2021/07/09
+# 2021/07/09  
+https://koajs.com/  
+https://www.esparkinfo.com/express-vs-koa.html  
 https://sequelize.org/master/  
 https://handlebarsjs.com/  
- 
+
+https://www.esparkinfo.com/node-js-with-mysql-using-sequelize-express.html  
+https://bezkoder.com/node-js-express-sequelize-mysql/  
+https://github.com/bezkoder/nodejs-express-sequelize-mysql  
+https://www.javatpoint.com/sequelize  
 
 # 2021/07/08  
 https://github.com/bjlanza/NodeJS_MySQL_API_Rest   
