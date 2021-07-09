@@ -15,6 +15,7 @@ npm config set registry https://registry.npmjs.org/
 # 2021/07/12  
 https://bluuweb.github.io/node/05-db/#cluster  
 https://github.com/bluuweb/curso-node-youtube/tree/03-mongodb  
+https://www.youtube.com/watch?v=IpQSsb-1N1g&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=13&ab_channel=Bluuweb%21  
   
 # 2021/07/09  
 https://koajs.com/  
