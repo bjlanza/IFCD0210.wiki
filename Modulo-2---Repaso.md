@@ -3,7 +3,11 @@
 ## NodeJS  
 
 https://www.w3schools.com/nodejs/nodejs_http.asp  
+## Ejemplos Github  
+
 https://github.com/bjlanza/NodeJS_MySQL_API_Rest  
+https://github.com/bjlanza/TestNodeSQL  
+https://bluuweb.github.io/node/03-vistas/#motores-de-plantilla  
 
 ## SQL  
 https://gestionbasesdatos.readthedocs.io/es/latest/index.html  
