@@ -11,7 +11,8 @@ Si existen problemas para descargar librerias probar con
 npm config set registry https://registry.npmjs.org/
 
 ```
-
+# 2021/07/16
+https://blog.structuralia.com/principios-agiles  
 # 2021/07/12  
 https://bluuweb.github.io/node/05-db/#cluster  
 https://github.com/bluuweb/curso-node-youtube/tree/03-mongodb  
