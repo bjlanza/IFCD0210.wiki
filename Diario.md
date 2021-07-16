@@ -5,7 +5,7 @@
 [LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)   
 
 
-Si existen problemas para descargar librerias probar con
+Si existen problemas para descargar librerías probar con: 
 
 ```
 npm config set registry https://registry.npmjs.org/
@@ -13,6 +13,23 @@ npm config set registry https://registry.npmjs.org/
 ```
 # 2021/07/16
 https://blog.structuralia.com/principios-agiles  
+
+# 2021/07/15  
+## Repositorios Clase
+
+* [Víctor Cuesta](https://github.com/victorjcb)  
+* [Emilio Alonso](https://github.com/emilioag48)  
+* [Marcos Morán](https://github.com/marcosmc17)  
+* [José](https://github.com/jomasapi)  
+* [María Antonia](https://github.com/nespraleon)  
+* [Sebastian](https://github.com/zeuseon)  
+* [Patricio Moreta](https://github.com/patriciomm)  
+* [Guillermo](https://github.com/guillermoAlc)  
+* [Sergio](https://github.com/tempry90)  
+* [Grecia](https://github.com/grecia010)  
+* [Kasra](https://github.com/kasramahdavi)  
+
+
 # 2021/07/12  
 https://bluuweb.github.io/node/05-db/#cluster  
 https://github.com/bluuweb/curso-node-youtube/tree/03-mongodb  
