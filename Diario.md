@@ -13,7 +13,9 @@ npm config set registry https://registry.npmjs.org/
 ```
 # 2021/07/19
 ## Maquinas Virtuales  
-[Virtual Box 6.1.22 - Windows](https://download.virtualbox.org/virtualbox/6.1.22/VirtualBox-6.1.22-144080-Win.exe  )
+[Virtual Box 6.1.22 - Windows](https://download.virtualbox.org/virtualbox/6.1.22/VirtualBox-6.1.22-144080-Win.exe)   
+https://releases.ubuntu.com/18.04.5/ubuntu-18.04.5-desktop-amd64.iso  
+https://sourceforge.net/projects/osboxes/files/v/vb/55-U-u/18.04/18.04.3/18.04.3VB-64bit.7z/download  
 # 2021/07/16
 https://blog.structuralia.com/principios-agiles  
 
