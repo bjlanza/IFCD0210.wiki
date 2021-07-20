@@ -16,6 +16,7 @@ npm config set registry https://registry.npmjs.org/
 [Virtual Box 6.1.22 - Windows](https://download.virtualbox.org/virtualbox/6.1.22/VirtualBox-6.1.22-144080-Win.exe)   
 https://releases.ubuntu.com/18.04.5/ubuntu-18.04.5-desktop-amd64.iso  
 https://sourceforge.net/projects/osboxes/files/v/vb/55-U-u/18.04/18.04.3/18.04.3VB-64bit.7z/download  
+https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova  
 
 https://es.wikipedia.org/wiki/M%C3%A1quina_virtual  
 https://es.wikipedia.org/wiki/Hipervisor  
