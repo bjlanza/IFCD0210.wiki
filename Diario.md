@@ -11,6 +11,9 @@ Si existen problemas para descargar librerías probar con:
 npm config set registry https://registry.npmjs.org/
 
 ```
+# 2021/07/21  
+https://morioh.com/p/52025a58054b?f=5c21fb01c16e2556b555ab32  
+
 # 2021/07/20  
 https://issuu.com/unioneditorialformacion.es/docs/mf0493-issuu
 
