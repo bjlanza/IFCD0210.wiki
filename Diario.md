@@ -12,7 +12,7 @@ npm config set registry https://registry.npmjs.org/
 
 ```
 # 2021/07/20  
-https://issuu.com/unioneditorialformacion.es/docs/uf1846-issuu  
+https://issuu.com/unioneditorialformacion.es/docs/mf0493-issuu
 
 ## Docker 
 https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-18-04-1-es  
