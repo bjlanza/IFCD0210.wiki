@@ -12,6 +12,8 @@ npm config set registry https://registry.npmjs.org/
 
 ```
 # 2021/07/21  
+https://openwebinars.net/blog/infraestructura-lamp-con-docker-compose/  
+https://github.com/sprintcube/docker-compose-lamp  
 
 [Tutorial Vue - FireBase](https://morioh.com/p/52025a58054b?f=5c21fb01c16e2556b555ab32  )
 
