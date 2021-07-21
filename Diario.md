@@ -15,6 +15,8 @@ npm config set registry https://registry.npmjs.org/
 https://openwebinars.net/blog/infraestructura-lamp-con-docker-compose/  
 https://github.com/sprintcube/docker-compose-lamp  
 
+https://riptutorial.com/mysql/example/15570/simple-example-with-docker-compose  
+
 [Tutorial Vue - FireBase](https://morioh.com/p/52025a58054b?f=5c21fb01c16e2556b555ab32  )
 
 ## Git  
