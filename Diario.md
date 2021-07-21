@@ -15,6 +15,12 @@ npm config set registry https://registry.npmjs.org/
 # 2021/07/22  
 https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
 https://rancher.com/docs/rancher/v2.x/en/installation/requirements/installing-docker/  
+https://github.com/brunocascio/docker-espanol  
+https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
+https://www.docker.com/101-tutorial  
+https://www.ionos.es/digitalguide/servidores/configuracion/tutorial-docker-instalacion-y-primeros-pasos/  
+https://assets.digitalocean.com/books/from-containers-to-kubernetes-with-nodejs.pdf  
+https://training.play-with-docker.com/  
 # 2021/07/21  
 https://openwebinars.net/blog/infraestructura-lamp-con-docker-compose/  
 https://github.com/sprintcube/docker-compose-lamp  
