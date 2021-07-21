@@ -11,6 +11,10 @@ Si existen problemas para descargar librerías probar con:
 npm config set registry https://registry.npmjs.org/
 
 ```
+
+# 2021/07/22  
+https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
+https://rancher.com/docs/rancher/v2.x/en/installation/requirements/installing-docker/  
 # 2021/07/21  
 https://openwebinars.net/blog/infraestructura-lamp-con-docker-compose/  
 https://github.com/sprintcube/docker-compose-lamp  
