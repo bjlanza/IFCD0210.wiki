@@ -13,14 +13,21 @@ npm config set registry https://registry.npmjs.org/
 ```
 
 # 2021/07/22  
-https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
-https://rancher.com/docs/rancher/v2.x/en/installation/requirements/installing-docker/  
+[Instalar Visual Studio Code en Ubuntu](https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l)   
+
+## Docker  
 https://github.com/brunocascio/docker-espanol  
-https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 https://www.docker.com/101-tutorial  
-https://www.ionos.es/digitalguide/servidores/configuracion/tutorial-docker-instalacion-y-primeros-pasos/  
-https://assets.digitalocean.com/books/from-containers-to-kubernetes-with-nodejs.pdf  
+https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
+https://www.ionos.es/digitalguide/servidores/configuracion/tutorial-docker-instalacion-y-primeros-pasos/    
+https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
 https://training.play-with-docker.com/  
+
+https://rancher.com/docs/rancher/v2.x/en/installation/requirements/installing-docker/  
+
+https://assets.digitalocean.com/books/from-containers-to-kubernetes-with-nodejs.pdf  
+
+
 # 2021/07/21  
 https://openwebinars.net/blog/infraestructura-lamp-con-docker-compose/  
 https://github.com/sprintcube/docker-compose-lamp  
