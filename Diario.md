@@ -11,6 +11,9 @@ Si existen problemas para descargar librerías probar con:
 npm config set registry https://registry.npmjs.org/
 
 ```
+# 2021/07/23  
+https://hub.docker.com/r/mindcrime30/docker-cura   Seguir instrucciones
+En nombres hay que poner no solo docker-cura si no mindcrime30/docker-cura   
 
 # 2021/07/22  
 [Instalar Visual Studio Code en Ubuntu](https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l)   
