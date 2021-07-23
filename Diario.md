@@ -15,6 +15,7 @@ npm config set registry https://registry.npmjs.org/
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
 https://askubuntu.com/questions/1339940/how-to-uninstall-vscode  
+https://snapcraft.io/install/code/ubuntu
 
 ## Cuda
 https://hub.docker.com/r/mindcrime30/docker-cura   Seguir instrucciones
