@@ -12,6 +12,9 @@ npm config set registry https://registry.npmjs.org/
 
 ```
 # 2021/07/23  
+https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
+
+## Cuda
 https://hub.docker.com/r/mindcrime30/docker-cura   Seguir instrucciones
 En nombres hay que poner no solo docker-cura si no mindcrime30/docker-cura   
 
