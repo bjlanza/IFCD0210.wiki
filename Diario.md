@@ -1,16 +1,14 @@
 # TOC - Tabla de Contenidos
 
+# 2021/07/26  
+https://docs.docker.com/compose/gettingstarted/  
+https://gist.github.com/carlessanagustin/4dbff0e59eefa505b7c2a6b98f68eb87  
 
-## Visual Studio Code Liveshare  
-[LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)   
+## OWASP   
+https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova
+https://github.com/WebGoat/WebGoat  
+https://github.com/bkimminich/juice-shop  
 
-
-Si existen problemas para descargar librerías probar con: 
-
-```
-npm config set registry https://registry.npmjs.org/
-
-```
 # 2021/07/23  
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
@@ -31,6 +29,7 @@ https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial
 https://www.ionos.es/digitalguide/servidores/configuracion/tutorial-docker-instalacion-y-primeros-pasos/    
 https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
 https://training.play-with-docker.com/  
+https://docker-curriculum.com/  
 
 https://rancher.com/docs/rancher/v2.x/en/installation/requirements/installing-docker/  
 
@@ -369,6 +368,8 @@ https://www.w3schools.com/JS/js_object_constructors.asp
 # 2021/04/28   
 https://uniwebsidad.com/libros/javascript/capitulo-4/funciones  
 
+## Visual Studio Code Liveshare  
+[LiveShare - Compartir Pantalla](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)    
 
 # 2021/04/27  
   ![varlet](https://user-images.githubusercontent.com/4384524/116123586-76fc1e80-a6c3-11eb-9da9-75c8bd588959.PNG)  
