@@ -3,6 +3,7 @@
 https://www.kali.org/docs/containers/installing-docker-on-kali/  
 https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
 ## OWASP   
+https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf  
 https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova  
 https://github.com/WebGoat/WebGoat  
 https://github.com/bkimminich/juice-shop  
