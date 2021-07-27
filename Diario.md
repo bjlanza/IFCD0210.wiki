@@ -7,6 +7,10 @@ https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf
 https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova  
 https://github.com/WebGoat/WebGoat  
 https://github.com/bkimminich/juice-shop  
+### Noticias  
+https://www.eldiario.es/madrid/madrid-deja-descubierto-datos-personales-pacientes-sistema-autocita-vacunacion_1_8013044.html  
+https://www.eldiario.es/tecnologia/fallo-web-sanidad-madrid-deja-descubierto-datos-rey-miles-personas_1_8114359.html  
+https://www.eldiario.es/tecnologia/madrid-pago-225-000-euros-indra-sistema-filtro-datos-personales-error-novato_1_8117493.html  
 
 # 2021/07/26  
 https://docs.docker.com/compose/gettingstarted/  
