@@ -1,6 +1,9 @@
 # TOC - Tabla de Contenidos
 # 2021/07/28   
 https://www.arbexam.blog/webgoat-sql-injection-intro/  
+https://hub.docker.com/r/prestashop/prestashop  
+https://about.lovia.life/docs/engineering/wordpress/local-wordpress-woocommerce-development-using-docker-and-docker-compose/  
+https://luisrosales.info/wordpress-code/how-to-setup-a-wordpress-site-with-woocommerce-using-docker-compose-and-xdebug-in-minutes/  
 # 2021/07/27  
 https://www.kali.org/docs/containers/installing-docker-on-kali/  
 https://documentation.portainer.io/v2.0/deploy/ceinstalldocker/  
