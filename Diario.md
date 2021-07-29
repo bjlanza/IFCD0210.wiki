@@ -1,6 +1,12 @@
 # TOC - Tabla de Contenidos  
 
 # 2021/07/29  
+## Instalacion 
+```
+rm -rf install
+
+mv admin/ adminfocyl
+```
 https://www.youtube.com/user/pildorasinformaticas  
 
 https://www.technicalkeeda.com/index.php/nodejs-tutorials/how-to-prevent-sql-injection-in-nodejs  
