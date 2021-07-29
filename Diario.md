@@ -1,7 +1,10 @@
 # TOC - Tabla de Contenidos  
 
 # 2021/07/29  
-## Instalacion 
+## Docker
+https://docs.docker.com/samples/wordpress/  
+
+## Instalación Prestashop 
 ```
 rm -rf install
 
