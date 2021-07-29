@@ -1,8 +1,14 @@
 # TOC - Tabla de Contenidos  
 
 # 2021/07/29  
-## Docker
+## Docker y Wordpress
 https://docs.docker.com/samples/wordpress/  
+### Tutoriales más complejos  
+https://www.section.io/engineering-education/docker-wordpress-containerizing-wordpress-with-docker-compose/  
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose-es  
+
+#
+https://www.webempresa.com/blog/importar-exportar-productos-woocommerce.html
 
 ## Instalación Prestashop 
 ```
