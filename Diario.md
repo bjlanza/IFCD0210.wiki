@@ -1,5 +1,11 @@
 # TOC - Tabla de Contenidos  
 
+# 2021/07/30
+https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/ - Con videos  
+
+https://staminamarketing.com/blog/guia-woocommerce/ - Artículos para cada tema  
+https://kinsta.com/es/blog/tutorial-de-woocommerce/
+
 # 2021/07/29  
 ## Docker y Wordpress
 https://docs.docker.com/samples/wordpress/  
