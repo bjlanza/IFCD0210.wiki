@@ -1,5 +1,8 @@
 # TOC - Tabla de Contenidos  
-
+Permisos carpeta compartida
+```
+sudo adduser $USER vboxsf
+```
 # 2021/07/30
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/ - Con videos  
 
