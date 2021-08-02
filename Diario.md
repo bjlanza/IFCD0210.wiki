@@ -3,6 +3,15 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+
+# 2021/08/02  
+https://hub.docker.com/_/adminer  
+
+## Vulnerabilidades  
+https://es.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures  
+https://cve.mitre.org/index.html  
+https://chandanbn.github.io/cvss/ - Calculadora CVSS  
+https://github.com/digininja/DVWA  
 # 2021/07/30
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/ - Con videos  
 
