@@ -5,6 +5,8 @@ sudo adduser $USER vboxsf
 ```
 
 # 2021/08/02  
+https://betterprogramming.pub/improve-page-load-performance-with-these-different-script-loading-techniques-b0d912eae7b1  
+
 https://hub.docker.com/_/adminer  
 
 ## Vulnerabilidades  
