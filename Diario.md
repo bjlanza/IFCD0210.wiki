@@ -3,6 +3,16 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+# 2021/08/03  
+## Git  
+https://www.diegocmartin.com/tutorial-git/  
+https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/tutorial-de-git/  
+https://bluuweb.github.io/tutorial-github/guia/fundamentos.html  
+https://blinry.itch.io/oh-my-git  
+
+## Markdown  
+https://www.markdownguide.org/basic-syntax/  
+https://blog.bitsrc.io/how-to-write-beautiful-and-meaningful-readme-md-for-your-next-project-897045e3f991  
 
 # 2021/08/02  
 https://betterprogramming.pub/improve-page-load-performance-with-these-different-script-loading-techniques-b0d912eae7b1  
