@@ -3,8 +3,9 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+<img src="https://user-images.githubusercontent.com/4384524/128013120-c2d7abb8-6f10-460e-9ae7-772e2d7848e6.png" alt="Girl in a jacket" width="500" height="600">
 
-[Captura de pantalla 2021-08-03 141005](https://user-images.githubusercontent.com/4384524/128013120-c2d7abb8-6f10-460e-9ae7-772e2d7848e6.png)  
+ 
 
 # 2021/08/03  
 ## Git  
