@@ -8,6 +8,11 @@ https://dev.to/cassiocappellari/fundamentals-of-rest-api-2nag
 https://dev.to/koladev/5-ways-to-write-functions-in-javascript-17d5  
 https://dev.to/andyrichardsonn/graphql-requests-over-http-s-are-slow-d1p  
 https://elementor.com/blog/web-design-trends/  
+https://dev.to/alexandrefreire/node-js-best-practices-list-july-2021-3p4k  
+https://dev.to/mariocarrion/building-microservices-in-go-graceful-shutdown-4adf  
+https://dev.to/akashshyam/to-typescript-or-to-not-3ad0  
+https://dev.to/hyggedev/how-to-stay-focused-as-a-self-taught-frontend-web-developer-7gp  
+https://dev.to/codesphere/what-are-callbacks-in-javascript-297h  
  
 
 # 2021/08/03  
