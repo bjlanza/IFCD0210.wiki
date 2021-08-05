@@ -3,8 +3,11 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
-![I](https://user-images.githubusercontent.com/4384524/128013120-c2d7abb8-6f10-460e-9ae7-772e2d7848e6.png)
-
+# 2021/08/06  
+https://dev.to/cassiocappellari/fundamentals-of-rest-api-2nag  
+https://dev.to/koladev/5-ways-to-write-functions-in-javascript-17d5  
+https://dev.to/andyrichardsonn/graphql-requests-over-http-s-are-slow-d1p  
+https://elementor.com/blog/web-design-trends/  
  
 
 # 2021/08/03  
