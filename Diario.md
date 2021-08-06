@@ -3,7 +3,16 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+# 2021/08/07
+https://rafarjonilla.com/  
+ 
+https://seoandreshoyos.com/nichos-seo/  
 
+https://www.linkedin.com/in/jorge-cabal-prieto-digital-manager/?originalSubdomain=es  
+https://seowarriors.club/#precios  
+https://www.studiopress.com/themes/genesis/  
+https://alexserrano.es/seodesdecero/  
+https://blogger3cero.com/  
 
 # 2021/08/06  
 
