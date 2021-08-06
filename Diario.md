@@ -3,7 +3,23 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+
+
 # 2021/08/06  
+
+## Repositorios Clase
+
+* [Víctor Cuesta](https://github.com/victorjcb)  
+* [Emilio Alonso](https://github.com/emilioag48)  
+* [Marcos Morán](https://github.com/marcosmc17)  
+* [José](https://github.com/jomasapi)  
+* [Sebastian](https://github.com/zeuseon)  
+* [Guillermo](https://github.com/guillermoAlc)  
+* [Sergio](https://github.com/tempry90)  
+* [Grecia](https://github.com/grecia010)  
+* [Kasra](https://github.com/kasramahdavi)  
+
+## Enlaces
 https://dev.to/cassiocappellari/fundamentals-of-rest-api-2nag  
 https://dev.to/koladev/5-ways-to-write-functions-in-javascript-17d5  
 https://dev.to/andyrichardsonn/graphql-requests-over-http-s-are-slow-d1p  
