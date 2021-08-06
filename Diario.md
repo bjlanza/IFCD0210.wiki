@@ -9,7 +9,6 @@ sudo adduser $USER vboxsf
 
 ## Repositorios Clase
 
-* [Víctor Cuesta](https://github.com/victorjcb)  
 * [Emilio Alonso](https://github.com/emilioag48)  
 * [Marcos Morán](https://github.com/marcosmc17)  
 * [José](https://github.com/jomasapi)  
