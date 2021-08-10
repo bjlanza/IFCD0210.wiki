@@ -96,6 +96,9 @@ https://www.syva.es/oferta-de-trabajo/buscamos-administrativo-a-para-nuestro-dep
 https://www.coursera.org/promo/coursera-birthday-2021  
 [Examenes Azure 900](https://www.chollometro.com/visit/threaddesc/558630/749736)  
 
+# CV  
+https://www.technologyreview.es/s/13586/busca-trabajo-consejos-para-que-su-cv-conquiste-la-ia-de-contratacion  
+
 # Noticias  
 ## TICs León
 https://www.lanuevacronica.com/castro-el-sector-tic-necesitara-mas-espacio-y-mas-profesionales-para-poder-avanzar  
