@@ -3,6 +3,31 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+# 2021/08/16  
+## JS  
+https://dev.to/snickdx/the-async-series-callbacks-5dc0  
+https://dev.to/koladev/a-simple-guide-to-asynchronous-javascript-callbacks-promises-async-await-4m03  
+https://dev.to/rafavls/testing-javascript-with-jest-unit-testing-jmb  
+https://dev.to/husain01/converting-javascript-to-es6-a-blog-explaining-the-benefits-of-es6-1ibg  
+https://dev.to/swarnaliroy94/javascript-string-manipulation-1pb0  
+https://dev.to/codefoxx/15-beginner-javascript-projects-to-improve-your-front-end-skills-5bcj  
+
+## NodeJs  
+https://dev.to/nditah/how-to-build-a-rest-api-with-node-prisma-and-postgresql-429a  
+https://morioh.com/p/cb359e0e7b19  ChatBot   
+https://www.youtube.com/watch?v=UCd6LorxpkY  
+## DB  
+https://dev.to/popoolatopzy/connecting-node-js-with-mysql-database-36dh  
+## Vue - React  
+https://morioh.com/p/4d8fff79fc92?f=5c21fb01c16e2556b555ab32  
+## Otro  
+https://dev.to/whitep4nth3r/what-is-an-api-587c  
+https://dev.to/salah856/implementing-domain-driven-design-part-ii-2i36  
+https://dev.to/morrone_carlo/the-best-vs-code-extensions-for-remote-working-e8e  
+https://morioh.com/p/c5259adfc22b - Jenkins  
+https://morioh.com/p/370a2ff7c175   
+https://morioh.com/p/1ec9ff20bbd3  
+
 # 2021/08/07
 https://rafarjonilla.com/  
  
