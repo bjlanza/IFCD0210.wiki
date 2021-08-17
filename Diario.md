@@ -7,6 +7,15 @@ sudo adduser $USER vboxsf
 https://dev.to/grayhat/devops-101-introduction-to-ansible-1n64  
 https://dev.to/alexomeyer/5-best-project-management-tools-you-might-not-know-about-j6b  
 https://dev.to/maxart2501/let-s-develop-a-qr-code-generator-part-v-masking-30dl    
+https://dev.to/comscience/javascript-this-illustrated-learn-it-once-and-for-all-i06   
+https://github.com/TheHeartCoder/rest-api---Node-express-mongodb---Todo-List-/blob/main/server.js   
+https://morioh.com/p/4c67728d7b44?f=5c21fb01c16e2556b555ab32   
+https://dev.to/rahulkumawat04/quiz-app-with-nodejs-for-beginners-548k  
+https://morioh.com/p/9fda7dcedb8f?f=60c59d87cb33627fbcc0a0f3  
+https://bitmaskers.in/rest-api-design-best-practices/  
+https://dev.to/lisahjung/beginner-s-guide-understanding-mapping-with-elasticsearch-and-kibana-3646  
+https://www.youtube.com/watch?v=9EDm31jFk74  
+https://www.youtube.com/channel/UCsLTvKac8CFaiTUBNw4gahQ/featured  
 # 2021/08/16  
 ## JS  
 https://dev.to/snickdx/the-async-series-callbacks-5dc0  
