@@ -3,6 +3,10 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+# 2021/08/18  
+https://dev.to/grayhat/devops-101-introduction-to-ansible-1n64  
+https://dev.to/alexomeyer/5-best-project-management-tools-you-might-not-know-about-j6b  
+https://dev.to/maxart2501/let-s-develop-a-qr-code-generator-part-v-masking-30dl    
 # 2021/08/16  
 ## JS  
 https://dev.to/snickdx/the-async-series-callbacks-5dc0  
