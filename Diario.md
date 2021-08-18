@@ -3,6 +3,14 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+# 2021/08/19  
+https://dev.to/emma_donery/docker-understanding-the-basics-2n37  
+https://dev.to/aurelievache/learning-go-by-examples-part-5-create-a-game-boy-advance-gba-game-in-go-5944  
+https://dev.to/github/how-to-use-github-pages-to-host-your-website-even-with-multiple-repos-27k2  
+https://morioh.com/p/fc50cc45927f?f=5c21fb01c16e2556b555ab32  
+https://dev.to/suprabhasupi/github-10-repo-for-javascript-developer-23a9  
+https://dev.to/web2033/vue-3-2-released-1n8b  
+https://dev.to/worldindev/10-new-javascript-features-in-es2020-that-you-should-know-3ohf  
 # 2021/08/18  
 https://dev.to/grayhat/devops-101-introduction-to-ansible-1n64  
 https://dev.to/alexomeyer/5-best-project-management-tools-you-might-not-know-about-j6b  
