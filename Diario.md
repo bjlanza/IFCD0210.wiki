@@ -3,6 +3,8 @@ Permisos carpeta compartida
 ```
 sudo adduser $USER vboxsf
 ```
+https://www.redhat.com/architect/apis-soap-rest-graphql-grpc
+
 # 2021/08/19  
 https://dev.to/emma_donery/docker-understanding-the-basics-2n37  
 https://dev.to/aurelievache/learning-go-by-examples-part-5-create-a-game-boy-advance-gba-game-in-go-5944  
