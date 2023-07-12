@@ -291,9 +291,9 @@ Adaptar el siguiente xml con vuestros datos para añadirlo a un XML común
 <nombre>Borja</nombre>
 <apellido1>Lanza</apellido1>
 <apellido2>Lopez</apellido2>
-<!--- femenino | masculino ---->
+<!--- femenino | masculino | no binario ---->
 <sexo>masculino</sexo>
-<!---ballicherato | fp | universidad---->
+<!---bachillerato | fp | universidad---->
 <estudios>universidad</estudios>
 <aficiones>
 <aficion>Perros</aficion>
